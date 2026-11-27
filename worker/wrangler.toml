@@ -1,0 +1,18 @@
+name = "idea-dashboard-ideas"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+# Comma-separated origins allowed to call the worker (your GitHub Pages origin, no path).
+ALLOWED_ORIGINS = "https://YOUR-USERNAME.github.io,http://localhost:8000"
+GEMINI_MODEL = "gemini-flash-lite-latest"
+DAILY_LIMIT_PER_IP = "20"
+
+# Secret (not in this file):  npx wrangler secret put GEMINI_API_KEY
+
+# Recommended: per-IP daily limit store. Create it with
+#   npx wrangler kv namespace create RATE_KV
+# then uncomment and paste the id it prints:
+# [[kv_namespaces]]
+# binding = "RATE_KV"
+# id = "PASTE_ID_HERE"
