@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:06:08Z",
+ "updated_at": "2026-12-05T09:00:37Z",
  "default_region": "IN",
  "regions": [
   {
@@ -14,21 +14,21 @@
    "name": "United States",
    "default_lang": "en",
    "file": "news-US.json",
-   "count": 199
+   "count": 200
   },
   {
    "code": "GB",
    "name": "United Kingdom",
    "default_lang": "en",
    "file": "news-GB.json",
-   "count": 196
+   "count": 200
   },
   {
    "code": "PK",
    "name": "Pakistan",
    "default_lang": "ur",
    "file": "news-PK.json",
-   "count": 199
+   "count": 200
   }
  ],
  "languages": {
