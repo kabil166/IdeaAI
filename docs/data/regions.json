@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:19:14Z",
+ "updated_at": "2026-12-24T16:41:19Z",
  "default_region": "IN",
  "regions": [
   {
@@ -7,28 +7,28 @@
    "name": "India",
    "default_lang": "hi-Latn",
    "file": "news-IN.json",
-   "count": 200
+   "count": 197
   },
   {
    "code": "US",
    "name": "United States",
    "default_lang": "en",
    "file": "news-US.json",
-   "count": 200
+   "count": 198
   },
   {
    "code": "GB",
    "name": "United Kingdom",
    "default_lang": "en",
    "file": "news-GB.json",
-   "count": 200
+   "count": 194
   },
   {
    "code": "PK",
    "name": "Pakistan",
    "default_lang": "ur",
    "file": "news-PK.json",
-   "count": 200
+   "count": 191
   }
  ],
  "languages": {
