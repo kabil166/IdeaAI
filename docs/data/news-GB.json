@@ -1,18 +1,18 @@
 {
- "updated_at": "2027-01-01T22:57:19Z",
+ "updated_at": "2027-01-02T03:23:50Z",
  "region": "GB",
  "clusters": [
   {
-   "id": "86ed6c9cf0",
+   "id": "04eb86bd76",
    "region": "GB",
-   "headline": "Ukrainian jailed for Starmer arson attacks 'now living in Hungary'",
+   "headline": "Man jailed over arson attack targeting Keir Starmer’s home deported",
    "category": "politics",
    "score": 38,
    "label": "rising",
-   "first_seen": "2027-01-01T22:10:32Z",
-   "last_seen": "2027-01-01T22:10:32Z",
+   "first_seen": "2027-01-02T02:48:45Z",
+   "last_seen": "2027-01-02T02:48:45Z",
    "sources": [
-    "Daily Mail"
+    "GB News"
    ],
    "safety": {
     "level": "ok",
@@ -27,64 +27,25 @@
    },
    "items": [
     {
-     "title": "Ukrainian jailed for Starmer arson attacks 'now living in Hungary'",
-     "source": "Daily Mail",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOV9MdC0xY0l3cFBMM3hqRURTNWFEZTRrTlMyXzVfbDFTY25TbUstTUFHMVFWaWJBaHJGQjZDWDQtc0JYOU13cDZkSmdCZXJNa09HX1ZVNk9QSzhHX1dmbHZMSGJTMzVsRWF1QzE0X0xVUGFOQko3cmo4RUhBTTFkakRSZzRzWVZNWEZiMzJfYzR6WmNwRGdsQXVlRl96WkQ3WWprN05TU2NWR0lNMHkxOTZOYWc?oc=5",
-     "published": "2027-01-01T22:10:32Z"
+     "title": "Man jailed over arson attack targeting Keir Starmer’s home deported",
+     "source": "GB News",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zNlBxNjM2NnZ0R3pYY2Frd2toNzFHbThTM3d5YVlPYnhNcmdySzl5ekRuc0h3V044cFVwek1RcTJVYzNydzE1Tk4tOUVTOHZIM1N1c24xWTdGWmxvR1VRWlZiZjFFdHRZaDk1bTlZVU1RUV9JblRWaVY2RXdZQQ?oc=5",
+     "published": "2027-01-02T02:48:45Z"
     }
    ],
    "ai": null
   },
   {
-   "id": "b817820f25",
+   "id": "0439cbf880",
    "region": "GB",
-   "headline": "M40 Warwickshire Crash: Driver Arrested Over Drink and Drug Driving",
-   "category": "court",
-   "score": 37,
+   "headline": "Vinted Seller Reports $78 Camera Scam After Buyer Requests Refund",
+   "category": "scam",
+   "score": 36,
    "label": "rising",
-   "first_seen": "2027-01-01T22:03:00Z",
-   "last_seen": "2027-01-01T22:03:00Z",
+   "first_seen": "2027-01-02T01:59:56Z",
+   "last_seen": "2027-01-02T01:59:56Z",
    "sources": [
-    "UKNIP"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "police_case",
-      "label": "Police case / probe"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "M40 Warwickshire Crash: Driver Arrested Over Drink and Drug Driving",
-     "source": "UKNIP",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVNrUEhoZlUtRVpZNVlpNDM0NlZGdXpGcjM3enlyZkpKZGNPbnk3bGYzYlZhdE43T0xNRVY3b1NBV2dhSGRjLVVmWWhvdzBfTXdzNDduNjllRnhETmtOQnBTQk45MVNEQk9xcHd1cXR4WXRtdVI1b3J4MExzU1A1NGdfU2xTeDFSTG41YUln?oc=5",
-     "published": "2027-01-01T22:03:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "1b8cc0904c",
-   "region": "GB",
-   "headline": "UK Prime Minister Burnham discusses Iran amid diplomat evacuation — Anadolu Agency",
-   "category": "politics",
-   "score": 37,
-   "label": "rising",
-   "first_seen": "2027-01-01T21:58:35Z",
-   "last_seen": "2027-01-01T21:58:35Z",
-   "sources": [
-    "UA.NEWS"
+    "cwibc.co.id"
    ],
    "safety": {
     "level": "ok",
@@ -99,25 +60,25 @@
    },
    "items": [
     {
-     "title": "UK Prime Minister Burnham discusses Iran amid diplomat evacuation — Anadolu Agency",
-     "source": "UA.NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTBXVmJTXzVISUttWk5qcm9iSFRzN3J5Sm55MUJLbnc0cTE4aDhGb2p0VXRFVUJJa1g0cXRzUzhFelFJakVzUkl2YVpWSERzRWR5ZUwzQmt0dEVyYmdpbExKbjdxYTVhVGRUWHpaSlB1cktrNFM4VlJhSzlqVTg2dzVhOTJoODVDVVBWWUdDTjk2dHRHdE9NcVpoQU9MYmcxbFp6Rk9ocFJqYnRvSUNFVFQ0UWxLNjhM?oc=5",
-     "published": "2027-01-01T21:58:35Z"
+     "title": "Vinted Seller Reports $78 Camera Scam After Buyer Requests Refund",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZ2VRWUhzT3lBWXZFZkpPVTR4SENoUC1adEtJNHA1R05QRGRucEpXWDVVVF9DSjdBSkNyT0dybGpHa0JINzFHamd5YXJUdkQySHlwSGJONlpWeVE3RVF3eQ?oc=5",
+     "published": "2027-01-02T01:59:56Z"
     }
    ],
    "ai": null
   },
   {
-   "id": "9ed7d363ed",
+   "id": "9cf00243a2",
    "region": "GB",
-   "headline": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "headline": "Appeal court bars vet group’s claim but leaves payment legality undecided",
    "category": "court",
-   "score": 35,
+   "score": 36,
    "label": "rising",
-   "first_seen": "2027-01-01T21:12:55Z",
-   "last_seen": "2027-01-01T21:12:55Z",
+   "first_seen": "2027-01-02T01:56:06Z",
+   "last_seen": "2027-01-02T01:56:06Z",
    "sources": [
-    "inkl"
+    "dukagjini.com"
    ],
    "safety": {
     "level": "careful",
@@ -126,16 +87,11 @@
      {
       "key": "court",
       "label": "Matter in court"
-     },
-     {
-      "key": "violence",
-      "label": "Death / violence"
      }
     ],
     "tips": [
      "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly.",
-     "No graphic visuals or jokes about victims. Satire only about the system, never the victims."
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
     ],
     "sources": 1,
     "established": 0,
@@ -143,10 +99,50 @@
    },
    "items": [
     {
-     "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-     "source": "inkl",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjlwMVJNZ0hVSFhEeS12bDA4Y2NnaFROVjRtWEEtSzZrR09IZGUyU0haYXVrVlNEbWxQYldGUTB5VVYzZlN5Z0NOenh1RUJLTThjUTVoREJScjZiN19GVVBwMDBqRTJDcFBkN1V3T2p0OE1KbkQwYUdaRjUtSEhodFczOXlPaW9nYkNPVW5fTjdqSkdRYjlLaUNDb0ZRandBZnRoTDBTYmE?oc=5",
-     "published": "2027-01-01T21:12:55Z"
+     "title": "Appeal court bars vet group’s claim but leaves payment legality undecided",
+     "source": "dukagjini.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmQ3ZVQ1dHUwaEstSXN0TXRhSXg1eTlkcGFuV28zSUFuSm1XcXhPZkFwcU5oOVFVZXJ1UjlOcWtGNmNERW1UTVI1MFdwSDdtUEVOYWY4RDQyZkp3b1pvLVo5blR1UnNzMjhibFZ4bkNTTzE4UTRnbTNteC11MUMtQjgzSzNLaDJDVDFaZkhSQ1lWUndmMmFlcDNTNmgzbVdsRGVwbVBLWlNxWnFULUE?oc=5",
+     "published": "2027-01-02T01:56:06Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "530fcb93f6",
+   "region": "GB",
+   "headline": "HMRC urged to make £18,000 personal allowance change as thousands back calls",
+   "category": "paisa",
+   "score": 13,
+   "label": "normal",
+   "first_seen": "2027-01-01T20:35:35Z",
+   "last_seen": "2027-01-01T20:35:35Z",
+   "sources": [
+    "St Helens Star",
+    "Leigh Journal"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "No established outlet has confirmed this yet. Verify before covering."
+    ],
+    "sources": 2,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "HMRC urged to make £18,000 personal allowance change as thousands back calls",
+     "source": "St Helens Star",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGNCMWhSUmdyMFYzeGU1bm1tdVRON3pkQTYtc1VBaEs2Nlg0bnpPQUNja282c21FRVVISG4xRmZZUEY4QmlBVVBpRmtTcFZhdjBHN0pHMktna1o1SkJUb2NJLXJtZ24xeHE1eEJnVjVqZEMzc2JXQUQzb3FhUGpvUmVtZW1Eb20xanh0RmpyZUhBVXpzdVIxbks2VnNLWS1q?oc=5",
+     "published": "2027-01-01T20:35:35Z"
+    },
+    {
+     "title": "HMRC urged to make £18,000 personal allowance change as thousands back calls",
+     "source": "Leigh Journal",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZVJtU0JvbXI0RWk0ZXpxTTRualBNakl2VTFRS2VhX1dNaThLUTFGcjRuTmdEUFF2WWxYWmlkalBhSW9WU3JKcVZ2ZUhsNUR4YVFodHNmaVlxMEl6NlFBZ1lSeHlzbDNHRkQ3MWctY2V3d05CZ05VcVMwMGVxN2l5bDcwR0hMY1VyVnAyRzRjblNfX21jYkM4dFNuY2JQbDM3?oc=5",
+     "published": "2027-01-01T20:35:35Z"
     }
    ],
    "ai": null
@@ -156,7 +152,7 @@
    "region": "GB",
    "headline": "California high court rejects governor's request to commute hundreds of death row sentences",
    "category": "court",
-   "score": 15,
+   "score": 13,
    "label": "normal",
    "first_seen": "2027-01-01T03:04:00Z",
    "last_seen": "2027-01-01T18:00:40Z",
@@ -227,7 +223,7 @@
    "region": "GB",
    "headline": "Housing market experts reveal parts of Britain that could ‘outperform’ in 2027",
    "category": "paisa",
-   "score": 14,
+   "score": 12,
    "label": "normal",
    "first_seen": "2027-01-01T00:01:00Z",
    "last_seen": "2027-01-01T18:16:09Z",
@@ -277,11 +273,51 @@
    "ai": null
   },
   {
+   "id": "041fa2c7e2",
+   "region": "GB",
+   "headline": "Nigel Farage wedding: Reform UK leader marries Laure Ferrari on New Year’s Eve",
+   "category": "politics",
+   "score": 11,
+   "label": "normal",
+   "first_seen": "2027-01-01T16:33:51Z",
+   "last_seen": "2027-01-01T19:30:26Z",
+   "sources": [
+    "Around Prague",
+    "UrduPoint"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "No established outlet has confirmed this yet. Verify before covering."
+    ],
+    "sources": 2,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Nigel Farage wedding: Reform UK leader marries Laure Ferrari on New Year’s Eve",
+     "source": "Around Prague",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQODN5Z2Vib0tKM0hLal96SXVJOWRZMlBBSHl0eWZXQTVwX0wtVHZiY0Vsc1hlbmVpMEUyUEJoOVBnN3NlQXB2cHRmZ05CNkdFU29oenpPSU5NRVFZYV9ETXFJclRpZUdmWllkRkk2eEw2bm5nVXFNUWJRVDFZQThFNHZhemlleTc5elZNSHR3VnlacndpTU5lLTNsaVlOUW91NjN3Qm9rakw0QWJ3RkhoUQ?oc=5",
+     "published": "2027-01-01T16:33:51Z"
+    },
+    {
+     "title": "Reform UK Leader Nigel Farage Marries Laure Ferrari",
+     "source": "UrduPoint",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEZ1R21OTzdSeUZNWTRKVGFwLW9nVGczTzJnaXpQVnIyMGZIWkpucjJFWHpQendaMkdrRFNTQV9wY212UWtvX0lFUHJUWHhsamRmd0tCdkhNRGotVktqUXNLblAwSGs0SmtnaWtoZWZlc2E5VkNNaDh6a283dmR1azJJM0FOdmIzNXc?oc=5",
+     "published": "2027-01-01T19:30:26Z"
+    }
+   ],
+   "ai": null
+  },
+  {
    "id": "a650cfa46d",
    "region": "GB",
    "headline": "Man arrested over attempted rape of girl, 14, in Stockport",
    "category": "court",
-   "score": 12,
+   "score": 10,
    "label": "normal",
    "first_seen": "2027-01-01T15:33:11Z",
    "last_seen": "2027-01-01T19:43:00Z",
@@ -331,7 +367,7 @@
    "region": "GB",
    "headline": "Supreme Court to rule on Palestine Action ban next week",
    "category": "court",
-   "score": 10,
+   "score": 9,
    "label": "normal",
    "first_seen": "2026-12-31T11:51:56Z",
    "last_seen": "2026-12-31T18:59:00Z",
@@ -382,92 +418,6 @@
      "source": "Middle East Eye",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNS1EMC1pSFNrY0E0VTY0cE4zWUlsM0p3bGdmZGF4TW5CQ2UwMV9mU1hLZENOZDFLVjM5WVB4SzAwWi1vX0RNWG9PaXNBRlgyMnlBRkR3eFZWWXkwRDFFQmN3bVdkODRINkdSek1iSUxib1BIQnA3NjNhdG10bU41VGxQbmRBSU1SaWdlb080Q2hoZ3ZJYm1SYzFRYVNNTjBUZEx0eHVlS3FwcXhCcWc?oc=5",
      "published": "2026-12-31T18:59:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "21a6f5fb7f",
-   "region": "GB",
-   "headline": "Supreme Court to rule on Palestine Action ban in early January",
-   "category": "court",
-   "score": 9,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:00:16Z",
-   "last_seen": "2027-01-01T17:29:00Z",
-   "sources": [
-    "Nation.Cymru",
-    "Algemeiner.com"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "No established outlet has confirmed this yet. Verify before covering.",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 2,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Supreme Court to rule on Palestine Action ban in early January",
-     "source": "Nation.Cymru",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbDNncHptNjZCS1FrWGN0UGI0cENZT1EtbE5ZZmJRTkNKWUVFRTlJbEZvelk5cDRTRzktN0xLYzhvZHhZMjJ4M1IzenFNTHpsQzd2dEJFTlotSEZxX1pGMkpjUjd1V3JpQlR2NUlIZW01blY2MnNDRm00MUpPNlhZdEZ2TjZMelVhNkdJMHR2STNQQQ?oc=5",
-     "published": "2027-01-01T09:00:16Z"
-    },
-    {
-     "title": "UK Supreme Court to Rule on Palestine Action Terror Ban Next Week",
-     "source": "Algemeiner.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUpHVUdSQm16cUxlQ01IZXJHdHMxaENPOW1NbUh4SVR2MnpTZm5MMTRBazFyNzB0Zm9iTDJOVklhbTk1NC10UXg5ZWEzXzZjTlFCRnhtWW9zNkFsdzdZVkdQeHFtVVNmbXBrdHprWlFsTG5wbGhGdXhLWmF3RmdwTEpHMGJaUUxlR2VzV1FkSElJY01Hck9mY09HV0FleXc?oc=5",
-     "published": "2027-01-01T17:29:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "5431358119",
-   "region": "GB",
-   "headline": "HMRC confirms it will issue £100 fines to households from January",
-   "category": "paisa",
-   "score": 9,
-   "label": "normal",
-   "first_seen": "2027-01-01T07:10:00Z",
-   "last_seen": "2027-01-01T07:43:00Z",
-   "sources": [
-    "The Mirror",
-    "Liverpool Echo"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "No established outlet has confirmed this yet. Verify before covering."
-    ],
-    "sources": 2,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "HMRC confirms it will issue £100 fines to households from January",
-     "source": "The Mirror",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzdnd0QTVUT01xLTdsSmhRZ3ZPU3dHU3p4MU1OT2lYTkw1NWpSM2VvYnhMdm9Ua2NzdWJldUs2TkdXeG9VY3VkYUdvdEdya0wtb0ljd1lqdE5meEpHdGlocjJqS0FXcGZLOUduQXkwQWt4YVBEQ1FVOdIBfkFVX3lxTFBHbzNmMnQ1VEhqcGtPbW5mVXpGRzZQVzBSUHczNC1RbUJBOFRlY283WDRPelZhMlpPb3VHaXVsWjI4Xzc2TnR3bF9lbWRDaFg5Z29HeDhFWTQ1OTBfNENlNndGVWhYcDhLbjYwYUxMaHh1WnFIRm1mSlNOQU9VQQ?oc=5",
-     "published": "2027-01-01T07:10:00Z"
-    },
-    {
-     "title": "HMRC confirms £100 fines for households to be sent out in January",
-     "source": "Liverpool Echo",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2tqcTNLWjM0Mkg2UXU1Vk5lREdzRTloVlktRGJ5ZTBRTFFid01xVUx2SWU3Mmktdnd3WFNlSlB1cFYxdVhrMVg3ZVZmTTV5SjFlYzBubzF4SmNJM0o3aVpNc0poNlhZWEUtQ2h3Zlk2VXVNWlM2Ql9Ja2pJWHo4N2ltMEhtYTE2RmJORWV2a3dMNGZIMV9VRWRrTdIBoAFBVV95cUxQU21aWTNWcW5pZlFGc3plQUpZSFg0SXlZdm5sQ2JQLXNJX0o4Q2FLdDV1X2MyLUduS1JMSXY2U004ZTg0a1hJYk9scVo5aE1mSlI0d1dZOUwxOUdJNlUtcXU2eHpWYklteklxZTlXRlg4VTRtVHFQMnF5SmwwSnJLdXR4SXhKblFpNEY1b0wxc1lrTG9KVFp1dVRuSy1sUE1a?oc=5",
-     "published": "2027-01-01T07:43:00Z"
     }
    ],
    "ai": null
@@ -587,11 +537,515 @@
    "ai": null
   },
   {
+   "id": "bb469acc76",
+   "region": "GB",
+   "headline": "Rental and Savings Income Tax UK: A 2027/28 Cash Plan for Landlords and Savers",
+   "category": "paisa",
+   "score": 8,
+   "label": "normal",
+   "first_seen": "2027-01-02T01:02:04Z",
+   "last_seen": "2027-01-02T01:02:04Z",
+   "sources": [
+    "Global Advisory Experts"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Rental and Savings Income Tax UK: A 2027/28 Cash Plan for Landlords and Savers",
+     "source": "Global Advisory Experts",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHBubGYxS29qRVJsaURnWUx3OTdYVTBoeEFpVzN5WWdUSGpnUXlpYXNnQldOQUFVZVNTWW9qR2FxSVRVQnpqcDdjMWpMWTZoZ29CODdjaFZrRFJ0SVdzZldjNFREOEZZWWFvdEZzdWxFT09xMHVOVEVHU1BnOGFVck5ydkZLbWk3QWJWUVEwT3pEeFk?oc=5",
+     "published": "2027-01-02T01:02:04Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "61a2965907",
+   "region": "GB",
+   "headline": "Keir Starmer arson attacker 'backed by Russia' is deported from Britain",
+   "category": "politics",
+   "score": 8,
+   "label": "normal",
+   "first_seen": "2027-01-01T23:56:38Z",
+   "last_seen": "2027-01-01T23:56:38Z",
+   "sources": [
+    "The Irish Sun"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Keir Starmer arson attacker 'backed by Russia' is deported from Britain",
+     "source": "The Irish Sun",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWh1dS1iM3AzaHhudWZTVWRPRkFna0dmXzI2T3Y3ajhtTERESUduVVdUckdjZTQzczJzbFh1RHNxNklWS3paa2hPN0Z6Zmhuakx0blZwQkNzT1FxdFYxSEhHWkdlbEpRcmRtOG1tOExteXB6aG1LY0ZDa1EweEYyUVZTbUo0ZVFP?oc=5",
+     "published": "2027-01-01T23:56:38Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "21a6f5fb7f",
+   "region": "GB",
+   "headline": "Supreme Court to rule on Palestine Action ban in early January",
+   "category": "court",
+   "score": 8,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:00:16Z",
+   "last_seen": "2027-01-01T17:29:00Z",
+   "sources": [
+    "Nation.Cymru",
+    "Algemeiner.com"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "No established outlet has confirmed this yet. Verify before covering.",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 2,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Supreme Court to rule on Palestine Action ban in early January",
+     "source": "Nation.Cymru",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbDNncHptNjZCS1FrWGN0UGI0cENZT1EtbE5ZZmJRTkNKWUVFRTlJbEZvelk5cDRTRzktN0xLYzhvZHhZMjJ4M1IzenFNTHpsQzd2dEJFTlotSEZxX1pGMkpjUjd1V3JpQlR2NUlIZW01blY2MnNDRm00MUpPNlhZdEZ2TjZMelVhNkdJMHR2STNQQQ?oc=5",
+     "published": "2027-01-01T09:00:16Z"
+    },
+    {
+     "title": "UK Supreme Court to Rule on Palestine Action Terror Ban Next Week",
+     "source": "Algemeiner.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUpHVUdSQm16cUxlQ01IZXJHdHMxaENPOW1NbUh4SVR2MnpTZm5MMTRBazFyNzB0Zm9iTDJOVklhbTk1NC10UXg5ZWEzXzZjTlFCRnhtWW9zNkFsdzdZVkdQeHFtVVNmbXBrdHprWlFsTG5wbGhGdXhLWmF3RmdwTEpHMGJaUUxlR2VzV1FkSElJY01Hck9mY09HV0FleXc?oc=5",
+     "published": "2027-01-01T17:29:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "4130c155dd",
+   "region": "GB",
+   "headline": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+   "category": "scam",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T22:36:00Z",
+   "last_seen": "2027-01-01T22:36:00Z",
+   "sources": [
+    "AOL.co.uk"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkthVHhleVY1MUl4WHhfZnh3UGluRGpiWWxENGl2UnVoWnpBVlNYNFVqQjFYMXpYR2VkR0ZMbW9NamI3WmVsbXlJeVlmaXVCV1ZiZGhrM1BnYUFpYUV0azI2M2hEWWR1cG9PaDY2WFJxUnhHdnVPZHRuemN5LXVyZFZlVQ?oc=5",
+     "published": "2027-01-01T22:36:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "86ed6c9cf0",
+   "region": "GB",
+   "headline": "Ukrainian jailed for Starmer arson attacks 'now living in Hungary'",
+   "category": "politics",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T22:10:32Z",
+   "last_seen": "2027-01-01T22:10:32Z",
+   "sources": [
+    "Daily Mail"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Ukrainian jailed for Starmer arson attacks 'now living in Hungary'",
+     "source": "Daily Mail",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOV9MdC0xY0l3cFBMM3hqRURTNWFEZTRrTlMyXzVfbDFTY25TbUstTUFHMVFWaWJBaHJGQjZDWDQtc0JYOU13cDZkSmdCZXJNa09HX1ZVNk9QSzhHX1dmbHZMSGJTMzVsRWF1QzE0X0xVUGFOQko3cmo4RUhBTTFkakRSZzRzWVZNWEZiMzJfYzR6WmNwRGdsQXVlRl96WkQ3WWprN05TU2NWR0lNMHkxOTZOYWc?oc=5",
+     "published": "2027-01-01T22:10:32Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "d74624894f",
+   "region": "GB",
+   "headline": "Energy rationing could return as a 'last resort' amid Labour's drive for Net Zero",
+   "category": "politics",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T22:10:13Z",
+   "last_seen": "2027-01-01T22:10:13Z",
+   "sources": [
+    "Daily Mail"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Energy rationing could return as a 'last resort' amid Labour's drive for Net Zero",
+     "source": "Daily Mail",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzNMZURUdDdibVRMZDVrYkliSFQtZE4tNGVpdms4YmN1MGNWQ01pTUtyeTFuR1FnZmpMV2JQT3l1ZWZZSUN4S3dhMjgxcXpuWWZHd2lOTWswcE1kREdVSmdLWXJUOFE3SkZZcHExM0t4RlNBUmZYbXJfYzNkQmtaZmRCOGctZVVFVWhrc3JLbEY5bG1uZVpsbW5KMTdkVktVaWgtM2YxMA?oc=5",
+     "published": "2027-01-01T22:10:13Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "b817820f25",
+   "region": "GB",
+   "headline": "M40 Warwickshire Crash: Driver Arrested Over Drink and Drug Driving",
+   "category": "court",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T22:03:00Z",
+   "last_seen": "2027-01-01T22:03:00Z",
+   "sources": [
+    "UKNIP"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "police_case",
+      "label": "Police case / probe"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "M40 Warwickshire Crash: Driver Arrested Over Drink and Drug Driving",
+     "source": "UKNIP",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVNrUEhoZlUtRVpZNVlpNDM0NlZGdXpGcjM3enlyZkpKZGNPbnk3bGYzYlZhdE43T0xNRVY3b1NBV2dhSGRjLVVmWWhvdzBfTXdzNDduNjllRnhETmtOQnBTQk45MVNEQk9xcHd1cXR4WXRtdVI1b3J4MExzU1A1NGdfU2xTeDFSTG41YUln?oc=5",
+     "published": "2027-01-01T22:03:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "1b8cc0904c",
+   "region": "GB",
+   "headline": "UK Prime Minister Burnham discusses Iran amid diplomat evacuation — Anadolu Agency",
+   "category": "politics",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T21:58:35Z",
+   "last_seen": "2027-01-01T21:58:35Z",
+   "sources": [
+    "UA.NEWS"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "UK Prime Minister Burnham discusses Iran amid diplomat evacuation — Anadolu Agency",
+     "source": "UA.NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTBXVmJTXzVISUttWk5qcm9iSFRzN3J5Sm55MUJLbnc0cTE4aDhGb2p0VXRFVUJJa1g0cXRzUzhFelFJakVzUkl2YVpWSERzRWR5ZUwzQmt0dEVyYmdpbExKbjdxYTVhVGRUWHpaSlB1cktrNFM4VlJhSzlqVTg2dzVhOTJoODVDVVBWWUdDTjk2dHRHdE9NcVpoQU9MYmcxbFp6Rk9ocFJqYnRvSUNFVFQ0UWxLNjhM?oc=5",
+     "published": "2027-01-01T21:58:35Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "9ed7d363ed",
+   "region": "GB",
+   "headline": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "category": "court",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T21:12:55Z",
+   "last_seen": "2027-01-01T21:12:55Z",
+   "sources": [
+    "inkl"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     },
+     {
+      "key": "violence",
+      "label": "Death / violence"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly.",
+     "No graphic visuals or jokes about victims. Satire only about the system, never the victims."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+     "source": "inkl",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjlwMVJNZ0hVSFhEeS12bDA4Y2NnaFROVjRtWEEtSzZrR09IZGUyU0haYXVrVlNEbWxQYldGUTB5VVYzZlN5Z0NOenh1RUJLTThjUTVoREJScjZiN19GVVBwMDBqRTJDcFBkN1V3T2p0OE1KbkQwYUdaRjUtSEhodFczOXlPaW9nYkNPVW5fTjdqSkdRYjlLaUNDb0ZRandBZnRoTDBTYmE?oc=5",
+     "published": "2027-01-01T21:12:55Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "540895703b",
+   "region": "GB",
+   "headline": "Two arrested after man dies in Slough triple stabbing",
+   "category": "court",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T06:07:09Z",
+   "last_seen": "2027-01-01T16:33:34Z",
+   "sources": [
+    "BBC",
+    "ITVX"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": true,
+    "flags": [
+     {
+      "key": "police_case",
+      "label": "Police case / probe"
+     },
+     {
+      "key": "violence",
+      "label": "Death / violence"
+     }
+    ],
+    "tips": [
+     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt.",
+     "No graphic visuals or jokes about victims. Satire only about the system, never the victims."
+    ],
+    "sources": 2,
+    "established": 1,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Two arrested after man dies in Slough triple stabbing",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZQTZWZXpBOUNPa1l5NWJhLUtjbURBYUtwcFJVLWNkTEZQTEMzRUxwSlBXQUFMc2ZfV0VtSDFLemRSdVc4clh4ekY2X0UtSXlIakloU19yT1JGN00?oc=5",
+     "published": "2027-01-01T06:07:09Z"
+    },
+    {
+     "title": "Pair arrested on suspicion of murder after man dies in triple stabbing | ITV News",
+     "source": "ITVX",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEtIZTJQNFdXLTFjbWF3T2tzTEh3NWVxY29fajAwdmNfYUV2Wm5PQmx3YUkxa0NpSlVJQzg0SzN0UWZoNmktZmY2eUlqMmdoOHEwb21iVmlTVWxpd2RsV3E4aTBaQ3ZwbVBDZWZnb0ZmV0pjeWhOSlhKZFpENVZjS1NPZVJHMHhjdTEwRndPS3Q0RXM0TzhvXzBKOEFYbEVnS0djVzZMVlhLUQ?oc=5",
+     "published": "2027-01-01T16:33:34Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "5431358119",
+   "region": "GB",
+   "headline": "HMRC confirms it will issue £100 fines to households from January",
+   "category": "paisa",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T07:10:00Z",
+   "last_seen": "2027-01-01T07:43:00Z",
+   "sources": [
+    "The Mirror",
+    "Liverpool Echo"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "No established outlet has confirmed this yet. Verify before covering."
+    ],
+    "sources": 2,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "HMRC confirms it will issue £100 fines to households from January",
+     "source": "The Mirror",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzdnd0QTVUT01xLTdsSmhRZ3ZPU3dHU3p4MU1OT2lYTkw1NWpSM2VvYnhMdm9Ua2NzdWJldUs2TkdXeG9VY3VkYUdvdEdya0wtb0ljd1lqdE5meEpHdGlocjJqS0FXcGZLOUduQXkwQWt4YVBEQ1FVOdIBfkFVX3lxTFBHbzNmMnQ1VEhqcGtPbW5mVXpGRzZQVzBSUHczNC1RbUJBOFRlY283WDRPelZhMlpPb3VHaXVsWjI4Xzc2TnR3bF9lbWRDaFg5Z29HeDhFWTQ1OTBfNENlNndGVWhYcDhLbjYwYUxMaHh1WnFIRm1mSlNOQU9VQQ?oc=5",
+     "published": "2027-01-01T07:10:00Z"
+    },
+    {
+     "title": "HMRC confirms £100 fines for households to be sent out in January",
+     "source": "Liverpool Echo",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2tqcTNLWjM0Mkg2UXU1Vk5lREdzRTloVlktRGJ5ZTBRTFFid01xVUx2SWU3Mmktdnd3WFNlSlB1cFYxdVhrMVg3ZVZmTTV5SjFlYzBubzF4SmNJM0o3aVpNc0poNlhZWEUtQ2h3Zlk2VXVNWlM2Ql9Ja2pJWHo4N2ltMEhtYTE2RmJORWV2a3dMNGZIMV9VRWRrTdIBoAFBVV95cUxQU21aWTNWcW5pZlFGc3plQUpZSFg0SXlZdm5sQ2JQLXNJX0o4Q2FLdDV1X2MyLUduS1JMSXY2U004ZTg0a1hJYk9scVo5aE1mSlI0d1dZOUwxOUdJNlUtcXU2eHpWYklteklxZTlXRlg4VTRtVHFQMnF5SmwwSnJLdXR4SXhKblFpNEY1b0wxc1lrTG9KVFp1dVRuSy1sUE1a?oc=5",
+     "published": "2027-01-01T07:43:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "dc36e5db60",
+   "region": "GB",
+   "headline": "26 money dates in 2027 that'll affect your bills, wages and tax",
+   "category": "paisa",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2027-01-01T06:00:00Z",
+   "last_seen": "2027-01-01T06:00:00Z",
+   "sources": [
+    "Cambridge News",
+    "Wales Online"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "No established outlet has confirmed this yet. Verify before covering."
+    ],
+    "sources": 2,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "26 money dates in 2027 that'll affect your bills, wages and tax",
+     "source": "Cambridge News",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFU5TTZObVZ3N1R6Q2xtTlNfWTJfVGszem0zNTJka2F3c1F3Rk9MQjAtTWlMUy0yUkNuWGtSUy1QMXllWmo1SEVVaElWMTIwZHBFZ0QtWW14dlZPUzItWFdpN19yenc5cFBjNGtsOTZxbXBkQUg2V1lHLWhCZUtjYUdZbkZJc3pRQnR2d09Jbjc?oc=5",
+     "published": "2027-01-01T06:00:00Z"
+    },
+    {
+     "title": "26 money dates in 2027 that'll affect your bills, wages and tax",
+     "source": "Wales Online",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdnRjRkFKR01veHJ6SnhPMVdxbmNkRVdLTUFxQ19DaHRuLTRYMkJKdXI1NWllcmNzZFRyUjhfRmhrejhXTVlaVTBROXAwb2VKQS1OZzhKX050QUlqSEpGVlNaYXhDNzJxZFdtV3dDblFacUlYMWxDWVlwZGlmbWVCN1lIMFE?oc=5",
+     "published": "2027-01-01T06:00:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "bd36f60f9c",
+   "region": "GB",
+   "headline": "UK bank collapses into administration as Bank of England issues statement",
+   "category": "paisa",
+   "score": 7,
+   "label": "normal",
+   "first_seen": "2026-12-31T12:59:00Z",
+   "last_seen": "2026-12-31T21:31:00Z",
+   "sources": [
+    "Daily Express",
+    "Yorkshire Live",
+    "Daily Star"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "No established outlet has confirmed this yet. Verify before covering."
+    ],
+    "sources": 3,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "UK bank collapses into administration as Bank of England issues statement",
+     "source": "Daily Express",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPblFPelJrNVhLUTZYOHRacTBwZ0t2WE0yQzhSZTFoRHp5N3lsUjJUOWVDVUxxUnBkRGxoUE9JaGlwT0JfUzBiRDh3aVplZWRHZ1Boa1hVV01TQTF0WXRYQ3VmbEQ0VENHZHEyN3RLMUxrbjkwU0FmeERWX1FZdjlsM3BES0I1eFZ0WHlkSUxFZ05oOXBZ0gGaAUFVX3lxTE55OUlHd1ZmZWUyZmlRaUQ4VFZhMDBBWnNkLVJ4Y2FoRzMzZENPMXBzWVMyQnhqaVJPSjFCUU9kNmE2QVI1NjVWYmRQTUgxWU83cVVyYl9VS2FfOVI2TjZKUkluOUgxV3ZPOElfaF9RNDdGUXp2aVpRZkktV0xtejJnU2tEMTYtVmIwVWFueEZnc2dSLWF5Rk9id0E?oc=5",
+     "published": "2026-12-31T12:59:00Z"
+    },
+    {
+     "title": "UK bank enters administration as Bank of England issues update",
+     "source": "Yorkshire Live",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZJME0yUVR3ZVZrYnFmbTkwY05UeGpQMlllZEJNRGRYUzd0Uk5jN2VraWJyaEYxaUg1QTFDYlBhVXI0TGNuUlpDV2NER3RoMXAtMF85QjN3VmNyVWV5SXdyMXF6Vm1uT3NULXNxekxadTU0T2IxQks1LURvd1l1WjJaNzdEVkljMmdpY0hKU3pfbEY0TFhFUNIBngFBVV95cUxQd2NPSkg5bnRGaE41WWxYMEFuZzNLT1pMeWtTcVJ0elFuYlJyVnRvU0VZeFozSkFGZTZpbXljc1RZd1gxcjhjVzZBRkVsYk1WZWkzQ3czbHVVaVZRem44NFVoVXJKbjJ5NURnRmVSWEprT0Y5VFM0cldTNmJnX0R3TW9iYXFoTnUzc3ROUVdlOWFxdjQ5VS15UnFpUHdvZw?oc=5",
+     "published": "2026-12-31T15:12:00Z"
+    },
+    {
+     "title": "Major UK bank collapses into administration as deposit safety statement issued",
+     "source": "Daily Star",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZkhscEt6cWZRZTdiaERXSXZydm1Rc2ZPazRBN1hOcDl2akxaejBBODJVeUl5Yk45WXFHMmJvNHZlWkJ4SW5VNVFsYVl6Y1FxU3cxT3o0V0hkQjlKbXhidVNsazNsNWRlNWJGYUNfcmtDT0d1ZzdsR1d4VzEya2U2OXMwLURDaWU3Rmx0VHJzNjdUcTVJTUdR?oc=5",
+     "published": "2026-12-31T21:31:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
    "id": "7b3a7507c8",
    "region": "GB",
    "headline": "Andy Burnham | Labour, Prime Minister, Mayor of Greater Manchester, & ‘King of the North’",
    "category": "politics",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T20:44:37Z",
    "last_seen": "2027-01-01T20:44:37Z",
@@ -620,44 +1074,11 @@
    "ai": null
   },
   {
-   "id": "530fcb93f6",
-   "region": "GB",
-   "headline": "HMRC urged to make £18,000 personal allowance change as thousands back calls",
-   "category": "paisa",
-   "score": 8,
-   "label": "normal",
-   "first_seen": "2027-01-01T20:35:35Z",
-   "last_seen": "2027-01-01T20:35:35Z",
-   "sources": [
-    "St Helens Star"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "HMRC urged to make £18,000 personal allowance change as thousands back calls",
-     "source": "St Helens Star",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGNCMWhSUmdyMFYzeGU1bm1tdVRON3pkQTYtc1VBaEs2Nlg0bnpPQUNja282c21FRVVISG4xRmZZUEY4QmlBVVBpRmtTcFZhdjBHN0pHMktna1o1SkJUb2NJLXJtZ24xeHE1eEJnVjVqZEMzc2JXQUQzb3FhUGpvUmVtZW1Eb20xanh0RmpyZUhBVXpzdVIxbks2VnNLWS1q?oc=5",
-     "published": "2027-01-01T20:35:35Z"
-    }
-   ],
-   "ai": null
-  },
-  {
    "id": "45dfc9d501",
    "region": "GB",
    "headline": "Murder investigation after man dies in Leeds - as five arrested",
    "category": "court",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T20:21:14Z",
    "last_seen": "2027-01-01T20:21:14Z",
@@ -701,7 +1122,7 @@
    "region": "GB",
    "headline": "HMRC sending letters and fines to people earning over £30,000 in 2027",
    "category": "paisa",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T20:18:00Z",
    "last_seen": "2027-01-01T20:18:00Z",
@@ -734,7 +1155,7 @@
    "region": "GB",
    "headline": "Energy secretary ‘on resignation watch’ as cabinet split over Rosebank",
    "category": "politics",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T20:00:00Z",
    "last_seen": "2027-01-01T20:00:00Z",
@@ -767,7 +1188,7 @@
    "region": "GB",
    "headline": "Bradford Flip Out Sexual Assault Investigation: Man Arrested",
    "category": "court",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T19:52:00Z",
    "last_seen": "2027-01-01T19:52:00Z",
@@ -811,7 +1232,7 @@
    "region": "GB",
    "headline": "Car and van drivers handed up to £450 cash boost after HMRC rule change in January",
    "category": "paisa",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T19:51:00Z",
    "last_seen": "2027-01-01T19:51:00Z",
@@ -844,7 +1265,7 @@
    "region": "GB",
    "headline": "Second teenager appears in court charged with murder of Archie Cruxton, 17",
    "category": "court",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T19:51:00Z",
    "last_seen": "2027-01-01T19:51:00Z",
@@ -893,7 +1314,7 @@
    "region": "GB",
    "headline": "Arsonist behind Starmer attack living freely in Hungary",
    "category": "politics",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T19:40:00Z",
    "last_seen": "2027-01-01T19:40:00Z",
@@ -922,44 +1343,11 @@
    "ai": null
   },
   {
-   "id": "041fa2c7e2",
-   "region": "GB",
-   "headline": "Reform UK Leader Nigel Farage Marries Laure Ferrari",
-   "category": "politics",
-   "score": 8,
-   "label": "normal",
-   "first_seen": "2027-01-01T19:30:26Z",
-   "last_seen": "2027-01-01T19:30:26Z",
-   "sources": [
-    "UrduPoint"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Reform UK Leader Nigel Farage Marries Laure Ferrari",
-     "source": "UrduPoint",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEZ1R21OTzdSeUZNWTRKVGFwLW9nVGczTzJnaXpQVnIyMGZIWkpucjJFWHpQendaMkdrRFNTQV9wY212UWtvX0lFUHJUWHhsamRmd0tCdkhNRGotVktqUXNLblAwSGs0SmtnaWtoZWZlc2E5VkNNaDh6a283dmR1azJJM0FOdmIzNXc?oc=5",
-     "published": "2027-01-01T19:30:26Z"
-    }
-   ],
-   "ai": null
-  },
-  {
    "id": "a077f1ecb4",
    "region": "GB",
    "headline": "Up to 3.8m homes could trigger inheritance tax bills",
    "category": "paisa",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T19:07:00Z",
    "last_seen": "2027-01-01T19:07:00Z",
@@ -992,7 +1380,7 @@
    "region": "GB",
    "headline": "Who is George Cottrell? Farage's best man is a close aide with a US wire fraud conviction",
    "category": "scam",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T19:00:54Z",
    "last_seen": "2027-01-01T19:00:54Z",
@@ -1025,7 +1413,7 @@
    "region": "GB",
    "headline": "Rob Cross' huge ban, unpaid tax bill and heartbreaking split from wife",
    "category": "paisa",
-   "score": 8,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T19:00:00Z",
    "last_seen": "2027-01-01T19:00:00Z",
@@ -1054,148 +1442,11 @@
    "ai": null
   },
   {
-   "id": "540895703b",
-   "region": "GB",
-   "headline": "Two arrested after man dies in Slough triple stabbing",
-   "category": "court",
-   "score": 8,
-   "label": "normal",
-   "first_seen": "2027-01-01T06:07:09Z",
-   "last_seen": "2027-01-01T16:33:34Z",
-   "sources": [
-    "BBC",
-    "ITVX"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": true,
-    "flags": [
-     {
-      "key": "police_case",
-      "label": "Police case / probe"
-     },
-     {
-      "key": "violence",
-      "label": "Death / violence"
-     }
-    ],
-    "tips": [
-     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt.",
-     "No graphic visuals or jokes about victims. Satire only about the system, never the victims."
-    ],
-    "sources": 2,
-    "established": 1,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Two arrested after man dies in Slough triple stabbing",
-     "source": "BBC",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZQTZWZXpBOUNPa1l5NWJhLUtjbURBYUtwcFJVLWNkTEZQTEMzRUxwSlBXQUFMc2ZfV0VtSDFLemRSdVc4clh4ekY2X0UtSXlIakloU19yT1JGN00?oc=5",
-     "published": "2027-01-01T06:07:09Z"
-    },
-    {
-     "title": "Pair arrested on suspicion of murder after man dies in triple stabbing | ITV News",
-     "source": "ITVX",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEtIZTJQNFdXLTFjbWF3T2tzTEh3NWVxY29fajAwdmNfYUV2Wm5PQmx3YUkxa0NpSlVJQzg0SzN0UWZoNmktZmY2eUlqMmdoOHEwb21iVmlTVWxpd2RsV3E4aTBaQ3ZwbVBDZWZnb0ZmV0pjeWhOSlhKZFpENVZjS1NPZVJHMHhjdTEwRndPS3Q0RXM0TzhvXzBKOEFYbEVnS0djVzZMVlhLUQ?oc=5",
-     "published": "2027-01-01T16:33:34Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "dc36e5db60",
-   "region": "GB",
-   "headline": "26 money dates in 2027 that'll affect your bills, wages and tax",
-   "category": "paisa",
-   "score": 8,
-   "label": "normal",
-   "first_seen": "2027-01-01T06:00:00Z",
-   "last_seen": "2027-01-01T06:00:00Z",
-   "sources": [
-    "Cambridge News",
-    "Wales Online"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "No established outlet has confirmed this yet. Verify before covering."
-    ],
-    "sources": 2,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "26 money dates in 2027 that'll affect your bills, wages and tax",
-     "source": "Cambridge News",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFU5TTZObVZ3N1R6Q2xtTlNfWTJfVGszem0zNTJka2F3c1F3Rk9MQjAtTWlMUy0yUkNuWGtSUy1QMXllWmo1SEVVaElWMTIwZHBFZ0QtWW14dlZPUzItWFdpN19yenc5cFBjNGtsOTZxbXBkQUg2V1lHLWhCZUtjYUdZbkZJc3pRQnR2d09Jbjc?oc=5",
-     "published": "2027-01-01T06:00:00Z"
-    },
-    {
-     "title": "26 money dates in 2027 that'll affect your bills, wages and tax",
-     "source": "Wales Online",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdnRjRkFKR01veHJ6SnhPMVdxbmNkRVdLTUFxQ19DaHRuLTRYMkJKdXI1NWllcmNzZFRyUjhfRmhrejhXTVlaVTBROXAwb2VKQS1OZzhKX050QUlqSEpGVlNaYXhDNzJxZFdtV3dDblFacUlYMWxDWVlwZGlmbWVCN1lIMFE?oc=5",
-     "published": "2027-01-01T06:00:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "bd36f60f9c",
-   "region": "GB",
-   "headline": "UK bank collapses into administration as Bank of England issues statement",
-   "category": "paisa",
-   "score": 8,
-   "label": "normal",
-   "first_seen": "2026-12-31T12:59:00Z",
-   "last_seen": "2026-12-31T21:31:00Z",
-   "sources": [
-    "Daily Express",
-    "Yorkshire Live",
-    "Daily Star"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "No established outlet has confirmed this yet. Verify before covering."
-    ],
-    "sources": 3,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "UK bank collapses into administration as Bank of England issues statement",
-     "source": "Daily Express",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPblFPelJrNVhLUTZYOHRacTBwZ0t2WE0yQzhSZTFoRHp5N3lsUjJUOWVDVUxxUnBkRGxoUE9JaGlwT0JfUzBiRDh3aVplZWRHZ1Boa1hVV01TQTF0WXRYQ3VmbEQ0VENHZHEyN3RLMUxrbjkwU0FmeERWX1FZdjlsM3BES0I1eFZ0WHlkSUxFZ05oOXBZ0gGaAUFVX3lxTE55OUlHd1ZmZWUyZmlRaUQ4VFZhMDBBWnNkLVJ4Y2FoRzMzZENPMXBzWVMyQnhqaVJPSjFCUU9kNmE2QVI1NjVWYmRQTUgxWU83cVVyYl9VS2FfOVI2TjZKUkluOUgxV3ZPOElfaF9RNDdGUXp2aVpRZkktV0xtejJnU2tEMTYtVmIwVWFueEZnc2dSLWF5Rk9id0E?oc=5",
-     "published": "2026-12-31T12:59:00Z"
-    },
-    {
-     "title": "UK bank enters administration as Bank of England issues update",
-     "source": "Yorkshire Live",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZJME0yUVR3ZVZrYnFmbTkwY05UeGpQMlllZEJNRGRYUzd0Uk5jN2VraWJyaEYxaUg1QTFDYlBhVXI0TGNuUlpDV2NER3RoMXAtMF85QjN3VmNyVWV5SXdyMXF6Vm1uT3NULXNxekxadTU0T2IxQks1LURvd1l1WjJaNzdEVkljMmdpY0hKU3pfbEY0TFhFUNIBngFBVV95cUxQd2NPSkg5bnRGaE41WWxYMEFuZzNLT1pMeWtTcVJ0elFuYlJyVnRvU0VZeFozSkFGZTZpbXljc1RZd1gxcjhjVzZBRkVsYk1WZWkzQ3czbHVVaVZRem44NFVoVXJKbjJ5NURnRmVSWEprT0Y5VFM0cldTNmJnX0R3TW9iYXFoTnUzc3ROUVdlOWFxdjQ5VS15UnFpUHdvZw?oc=5",
-     "published": "2026-12-31T15:12:00Z"
-    },
-    {
-     "title": "Major UK bank collapses into administration as deposit safety statement issued",
-     "source": "Daily Star",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZkhscEt6cWZRZTdiaERXSXZydm1Rc2ZPazRBN1hOcDl2akxaejBBODJVeUl5Yk45WXFHMmJvNHZlWkJ4SW5VNVFsYVl6Y1FxU3cxT3o0V0hkQjlKbXhidVNsazNsNWRlNWJGYUNfcmtDT0d1ZzdsR1d4VzEya2U2OXMwLURDaWU3Rmx0VHJzNjdUcTVJTUdR?oc=5",
-     "published": "2026-12-31T21:31:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
    "id": "1e3b826929",
    "region": "GB",
    "headline": "HMRC announces 5p rule at all petrol stations – starts on January 1",
    "category": "paisa",
-   "score": 7,
+   "score": 6,
    "label": "normal",
    "first_seen": "2027-01-01T18:52:00Z",
    "last_seen": "2027-01-01T18:52:00Z",
@@ -1224,11 +1475,55 @@
    "ai": null
   },
   {
+   "id": "d71878a513",
+   "region": "GB",
+   "headline": "Gavin Newsom torches California Supreme Court chief justice after death row reprieve bid goes down in flames",
+   "category": "court",
+   "score": 6,
+   "label": "normal",
+   "first_seen": "2027-01-01T17:42:20Z",
+   "last_seen": "2027-01-01T17:42:20Z",
+   "sources": [
+    "AOL.co.uk"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     },
+     {
+      "key": "violence",
+      "label": "Death / violence"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly.",
+     "No graphic visuals or jokes about victims. Satire only about the system, never the victims."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Gavin Newsom torches California Supreme Court chief justice after death row reprieve bid goes down in flames",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYm5fLUp2d1Jaam0wZHYwQmFHT2docE5teElZLXd6dk45dlN2bnNOcl9nZWphM052UFJVNkxHaGlnSDRWczdoNHZNY3g2UGx0Z25kZjlUR0hsc2RQME42aC1PWXhTdlFVNXR6bG4teHlka0ZJLXZ5YjVfSDg3Q21UbXJHSFdJaEdHaWJzN0RB?oc=5",
+     "published": "2027-01-01T17:42:20Z"
+    }
+   ],
+   "ai": null
+  },
+  {
    "id": "f7ae279616",
    "region": "GB",
    "headline": "How a £7.7m card game in Mayfair changed every fraud trial in England and Wales",
    "category": "scam",
-   "score": 7,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T17:23:00Z",
    "last_seen": "2027-01-01T17:23:00Z",
@@ -1261,7 +1556,7 @@
    "region": "GB",
    "headline": "Native American Cases And Policy To Watch In 2027",
    "category": "politics",
-   "score": 7,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T17:00:54Z",
    "last_seen": "2027-01-01T17:00:54Z",
@@ -1294,7 +1589,7 @@
    "region": "GB",
    "headline": "5 Supreme Court Cases To Watch In 2027",
    "category": "court",
-   "score": 7,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T17:00:28Z",
    "last_seen": "2027-01-01T17:00:28Z",
@@ -1333,7 +1628,7 @@
    "region": "GB",
    "headline": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
    "category": "politics",
-   "score": 7,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T17:00:00Z",
    "last_seen": "2027-01-01T17:00:00Z",
@@ -1366,7 +1661,7 @@
    "region": "GB",
    "headline": "Nuclear plant could be built in south Wales without UK government signoff",
    "category": "politics",
-   "score": 7,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T16:57:00Z",
    "last_seen": "2027-01-01T16:57:00Z",
@@ -1399,7 +1694,7 @@
    "region": "GB",
    "headline": "Bank of Canada Open Banking Feedback Due 31 Jan 2027",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T16:26:36Z",
    "last_seen": "2027-01-01T16:26:36Z",
@@ -1432,7 +1727,7 @@
    "region": "GB",
    "headline": "Teenager in court charged with murder of boy, 17, found stabbed in London",
    "category": "court",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T16:09:13Z",
    "last_seen": "2027-01-01T16:09:13Z",
@@ -1481,7 +1776,7 @@
    "region": "GB",
    "headline": "Veterans told to repay up to £91k after MoD pensions ‘cover-up’",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T16:01:00Z",
    "last_seen": "2027-01-01T16:01:00Z",
@@ -1514,7 +1809,7 @@
    "region": "GB",
    "headline": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T15:55:00Z",
    "last_seen": "2027-01-01T15:55:00Z",
@@ -1547,7 +1842,7 @@
    "region": "GB",
    "headline": "Tax-free Personal Allowance increased to £16,320 for HMRC self-assessment households",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T15:54:00Z",
    "last_seen": "2027-01-01T15:54:00Z",
@@ -1580,7 +1875,7 @@
    "region": "GB",
    "headline": "AW Trials Day At Newcastle 13th Feb Handicap - Southwell Results",
    "category": "court",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T15:42:43Z",
    "last_seen": "2027-01-01T15:42:43Z",
@@ -1613,7 +1908,7 @@
    "region": "GB",
    "headline": "Millions of households urged to act now to avoid £100 HMRC fine",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T15:34:00Z",
    "last_seen": "2027-01-01T15:34:00Z",
@@ -1646,7 +1941,7 @@
    "region": "GB",
    "headline": "‘You’d think I’m some kind of monster’: Green party’s Mothin Ali on being a rightwing target",
    "category": "politics",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T15:11:00Z",
    "last_seen": "2027-01-01T15:11:00Z",
@@ -1679,7 +1974,7 @@
    "region": "GB",
    "headline": "HMRC £673 overcharge 'but won’t refund' with taxpayers issued warning",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T14:51:00Z",
    "last_seen": "2027-01-01T14:51:00Z",
@@ -1712,7 +2007,7 @@
    "region": "GB",
    "headline": "Five arrests after man fatally injured near park",
    "category": "court",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T14:34:30Z",
    "last_seen": "2027-01-01T14:34:30Z",
@@ -1745,7 +2040,7 @@
    "region": "GB",
    "headline": "Lloyds Bank issues hopeful update for 'nearly three quarters of UK businesses'",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T14:20:00Z",
    "last_seen": "2027-01-01T14:20:00Z",
@@ -1778,7 +2073,7 @@
    "region": "GB",
    "headline": "What Investors Should Check Before the April Tax Changes",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T14:10:06Z",
    "last_seen": "2027-01-01T14:10:06Z",
@@ -1807,11 +2102,44 @@
    "ai": null
   },
   {
+   "id": "2dd94658c5",
+   "region": "GB",
+   "headline": "Reform MPs storm out of Commons after Starmer brands Farage an ‘absolute disgrace’",
+   "category": "politics",
+   "score": 5,
+   "label": "normal",
+   "first_seen": "2027-01-01T14:04:08Z",
+   "last_seen": "2027-01-01T14:04:08Z",
+   "sources": [
+    "Herald.Wales"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Reform MPs storm out of Commons after Starmer brands Farage an ‘absolute disgrace’",
+     "source": "Herald.Wales",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4YmZ4RWR2Mmg1RGtzZDVNSzQ5WnVLd2FYZHVteHZqdnRSbmNkZXJCWmwxNnVpQ1c5RmpYemJNYVRPU3pQR1pfWnk4Wl9OOTUtQTFqYlRDMkhibXRqeFUyVU9IX0Y4V0s4aklQQlNPWGd5TncxTTNkUGpCT1J4b2lkbjJfTUNVRHAwWDdDS0swN3RVS2ZoRWdLN2NWanVSbXhobTM2UVU2RWZzWGJDdk81OVRubU0?oc=5",
+     "published": "2027-01-01T14:04:08Z"
+    }
+   ],
+   "ai": null
+  },
+  {
    "id": "e25afcfa15",
    "region": "GB",
    "headline": "Burnham’s New Year Resolution must be a “Right to Food” and an end to hunger, says Ian Byrne MP",
    "category": "politics",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T13:55:57Z",
    "last_seen": "2027-01-01T13:55:57Z",
@@ -1844,7 +2172,7 @@
    "region": "GB",
    "headline": "HMRC confirms 10 tax rates for 2027 with millions of households affected",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T13:35:00Z",
    "last_seen": "2027-01-01T13:35:00Z",
@@ -1877,7 +2205,7 @@
    "region": "GB",
    "headline": "Persia International Bank Enters Administration Amid Sanctions",
    "category": "paisa",
-   "score": 6,
+   "score": 5,
    "label": "normal",
    "first_seen": "2027-01-01T13:32:08Z",
    "last_seen": "2027-01-01T13:32:08Z",
@@ -1901,72 +2229,6 @@
      "source": "cwibc.co.id",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SSXNHam1nU2ozd0swWmk2eEdOR3VHcUtaS293Mi1xNEc4eUVQbFBKeWMxT0I0SzVzYXBMUzNXWUpxbS1sUnNrMFlvX0tVbkdMSGZ6WTY2eUFub0tpTV8xa25EU3Fhc1U?oc=5",
      "published": "2027-01-01T13:32:08Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "82b8f13fe1",
-   "region": "GB",
-   "headline": "High-Yield Business Savings Accounts UK 2027: Rates and Tax",
-   "category": "paisa",
-   "score": 6,
-   "label": "normal",
-   "first_seen": "2027-01-01T13:18:54Z",
-   "last_seen": "2027-01-01T13:18:54Z",
-   "sources": [
-    "JournalArta"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "High-Yield Business Savings Accounts UK 2027: Rates and Tax",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2YzRm1MSENSTXFqN0pZZ1NYemZYa0wwbUJxNEhYQTBxZHBQeEZMMGlsNUJ2YlI4R01xSVZKa0pmdzk3LUdjZ2FmVGw5aXFIYWl3Z3lreGkwSEZvTk5YdU41MzFXRlg0anZtUVlBbmx2SEs2X0RUdmpPYjhlT2M1NGhhWkxMejRYaXo5VFVrQXMwQ3dHbHBr?oc=5",
-     "published": "2027-01-01T13:18:54Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "571d4a4fd4",
-   "region": "GB",
-   "headline": "Claude chat titles were sent to fraud vendor Sift in error",
-   "category": "scam",
-   "score": 6,
-   "label": "normal",
-   "first_seen": "2027-01-01T13:12:16Z",
-   "last_seen": "2027-01-01T13:12:16Z",
-   "sources": [
-    "Resultsense"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Claude chat titles were sent to fraud vendor Sift in error",
-     "source": "Resultsense",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcDRJeXZvUkJHMDVoT1NseFpWX3JMMUNqcjkwNU9oMDl0R1pCM2trVEhOYzk4c2F5cWFmdFlObHl5Y0N0S09jZ3lUVkFvOWhwSjlTZDg2REpfNGc0c3ZUZWxSRWRvdGhWUThMNTNhRzBhQlNYNnM3OEhxNXhpNVhtbFJmY0U?oc=5",
-     "published": "2027-01-01T13:12:16Z"
     }
    ],
    "ai": null
@@ -2006,6 +2268,105 @@
      "source": "Birmingham Live",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2NrZjFraXZXblIwRm9qWGcwY3RCV0NPOWstQ3dBOXpndWl2ZC1rVDlzbzJlYV83a1hNZjBGUWFjNl9pQUZvVXloVlhuWFA4dUFLQjY3SGt2N3d3ZmJvN1k3UVZ2aENDblRkc0ttUTktVXVHN2tTMHBKemtXV0VrbG93QmNTeVhDSm1vUjhnMUEzSEFvdGkzT3RVRVZPTlNKRnFn0gGoAUFVX3lxTE5scHJtLW1rOGNpNjV2dVVjdk8ydlBpalN0aTdiaFhjcFljVHU2Vno1cllVN0VNaU1QYjNOX2JwcVBlY2VwUWJFbzdDTWJOdkFodlBjTVVBOGtlT3UxVDdKZzhvM0h5V3Fsaks0cUVnWVhYN29VcWdWU1JaSTJKUFRDeUYwakFZVFFZWjB3NXZLVlB1U3E1WDlDbkxvb1BYYzFIN2w1clllWg?oc=5",
      "published": "2027-01-01T13:22:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "82b8f13fe1",
+   "region": "GB",
+   "headline": "High-Yield Business Savings Accounts UK 2027: Rates and Tax",
+   "category": "paisa",
+   "score": 5,
+   "label": "normal",
+   "first_seen": "2027-01-01T13:18:54Z",
+   "last_seen": "2027-01-01T13:18:54Z",
+   "sources": [
+    "JournalArta"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "High-Yield Business Savings Accounts UK 2027: Rates and Tax",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2YzRm1MSENSTXFqN0pZZ1NYemZYa0wwbUJxNEhYQTBxZHBQeEZMMGlsNUJ2YlI4R01xSVZKa0pmdzk3LUdjZ2FmVGw5aXFIYWl3Z3lreGkwSEZvTk5YdU41MzFXRlg0anZtUVlBbmx2SEs2X0RUdmpPYjhlT2M1NGhhWkxMejRYaXo5VFVrQXMwQ3dHbHBr?oc=5",
+     "published": "2027-01-01T13:18:54Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "d621ee9120",
+   "region": "GB",
+   "headline": "SpaceX Is Selling Grok 5 at Half Price to Chase Claude and GPT",
+   "category": "paisa",
+   "score": 5,
+   "label": "normal",
+   "first_seen": "2027-01-01T13:18:00Z",
+   "last_seen": "2027-01-01T13:18:00Z",
+   "sources": [
+    "24/7 Wall St."
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "SpaceX Is Selling Grok 5 at Half Price to Chase Claude and GPT",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb01CcUR4ZkYydDlDVlhKM00xZzdTTHdYcC1YVEFOcXBZNWpwSlA1RHRZUGZhSzBVX1FBNWI1N0t0NnZTclNVb0hhN21mMktoMlNjRldJR1RJTDJOSkNNeEFiNFFKM0JNN1FOS0JjeUxueDRFcDFMLW1ZR0FZSGJvbDlsTWw5Wk9OcU5TczRLY21qUUN2M0lSaUZJNTBnOC12al9KbjdSLS1mUQ?oc=5",
+     "published": "2027-01-01T13:18:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "571d4a4fd4",
+   "region": "GB",
+   "headline": "Claude chat titles were sent to fraud vendor Sift in error",
+   "category": "scam",
+   "score": 5,
+   "label": "normal",
+   "first_seen": "2027-01-01T13:12:16Z",
+   "last_seen": "2027-01-01T13:12:16Z",
+   "sources": [
+    "Resultsense"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Claude chat titles were sent to fraud vendor Sift in error",
+     "source": "Resultsense",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcDRJeXZvUkJHMDVoT1NseFpWX3JMMUNqcjkwNU9oMDl0R1pCM2trVEhOYzk4c2F5cWFmdFlObHl5Y0N0S09jZ3lUVkFvOWhwSjlTZDg2REpfNGc0c3ZUZWxSRWRvdGhWUThMNTNhRzBhQlNYNnM3OEhxNXhpNVhtbFJmY0U?oc=5",
+     "published": "2027-01-01T13:12:16Z"
     }
    ],
    "ai": null
@@ -2111,1438 +2472,6 @@
      "source": "Diplomacy and Law",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zM1VoMFFjd21YVzNsZUxsT2NSZG92QXZwQVFBMC0wYlpjaFVXRkFPZU9EaWRKRzd4d0Q4dUd0WldweWZJSWdYMi1aTWplVmwwazVtNnBUNVA4TXdJS3VDSUNrcEJKdHFfM0tDbEtsN3Y?oc=5",
      "published": "2027-01-01T12:45:45Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "bd8c9b03f9",
-   "region": "GB",
-   "headline": "Man arrested after fireworks narrowly miss party-goers and police on Newcastle's Bigg Market",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T12:39:00Z",
-   "last_seen": "2027-01-01T12:39:00Z",
-   "sources": [
-    "Chronicle Live"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "police_case",
-      "label": "Police case / probe"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Man arrested after fireworks narrowly miss party-goers and police on Newcastle's Bigg Market",
-     "source": "Chronicle Live",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1dIVE5pOEtMUEJ5alB2SFFVeVk3U3gwcHpreGZTRE9WZXVtUnFsVWYwRk42Y25XYklnN19mQl9XbnNqTjBQOXFBb0Y5bHB0UWJhMjBCSko2azZOaFBnMU5XSVE4WDlMUXFoY0FiVlZXbXFwMmRSdmQxR1VlcGRZNkNydjFVRVEtd01pVGJESUZyQ2g5bnVZQ2tCbW11OUJi0gGmAUFVX3lxTE1TN0hhdjgzNThEQTIwSTljLXZ5YWc0M19EeXlmNHI2MWt6Y19wb0k4OEZwMVpYaXAwX1hWNTBGWDB1V2RLeG1EdndpVDJYaWhtRktWMHlQWGd0QjJhVUd3ZVhDN1VSNEhaMXI0S3UtaUFKRVE0M0NEM0Fta1lKSi1oSldSOU9DS0FqSTNBeV9nNEg3SWQyQU4yLXdyeGVqN0JVLUp2WGc?oc=5",
-     "published": "2027-01-01T12:39:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "c5ad3409c0",
-   "region": "GB",
-   "headline": "What you should do about ominous stock market 'death cross' signal",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T12:25:16Z",
-   "last_seen": "2027-01-01T12:25:16Z",
-   "sources": [
-    "This is Money"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "violence",
-      "label": "Death / violence"
-     },
-     {
-      "key": "market",
-      "label": "Money / markets"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "No graphic visuals or jokes about victims. Satire only about the system, never the victims.",
-     "Add 'not financial advice'. Don't tell viewers to buy or sell."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "What you should do about ominous stock market 'death cross' signal",
-     "source": "This is Money",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGM3TEFGV3BPaUY4c09ucndGX3dGUUJVV3RZNFpubFJ0ZEhqNFo3UTBVTG1KallrZzZlUk5ESTQxclBhSDZYTWhnOEhXQkJ3SFRnZ2RLNjRXdGF5SFNGOVBJc0o2clpibW0zS2hoQmVkNTBxUmhZcktXZGxpLVBaYWlGVGN5UGJOSmZvb1pSMXdUOG1pdFNIUW1VLWR2cXJMV0pxanctc2E?oc=5",
-     "published": "2027-01-01T12:25:16Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "b18cf706f3",
-   "region": "GB",
-   "headline": "CEO Falls for Elaborate Phishing Scam After Recognising His Former Mentor in a Fake Video Call",
-   "category": "scam",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T12:15:10Z",
-   "last_seen": "2027-01-01T12:15:10Z",
-   "sources": [
-    "www.techtimes.co.uk"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "CEO Falls for Elaborate Phishing Scam After Recognising His Former Mentor in a Fake Video Call",
-     "source": "www.techtimes.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEhuU3BSR1lvclJZQ011TzRnYW0tQ1BBZUtHSDRTNHBlQVhERUpSeFhkWnQ0dGh5UFp4VWcxR0djZ284Mk5TcFZuS1BLaUJtcFRhY0NMWEtoc0thUGpnRzRLMEVmTFJhMFpKbVZmWkxNYTZTbWtYZ0xHMkxIQmhYeXV5aHVZX29kZmNj?oc=5",
-     "published": "2027-01-01T12:15:10Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "89372639b4",
-   "region": "GB",
-   "headline": "Why 2027 could be most dramatic year yet for Trump from Nato snub, MORE tariffs chaos & new military ops",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T12:07:30Z",
-   "last_seen": "2027-01-01T12:07:30Z",
-   "sources": [
-    "The Irish Sun"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Why 2027 could be most dramatic year yet for Trump from Nato snub, MORE tariffs chaos & new military ops",
-     "source": "The Irish Sun",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HUnFhRnp1VkN6N2hjZFN5RmctWmtodW5WSzFzS3ZfTVF2MjVYVVZhXzdHQ0NwMGw4eHJZS0tsWm5aRjZzck02Q3BkVFVIZGZUNk1lRmJvU0pYN3VwcVQ4eGZpV3I1RkdSdU5fblp4T2NVQXhNd3ExeDR3?oc=5",
-     "published": "2027-01-01T12:07:30Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "c39f2f8276",
-   "region": "GB",
-   "headline": "Judge blocks Iowa GOP bid to revive absentee ballot signature checks",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T12:02:45Z",
-   "last_seen": "2027-01-01T12:02:45Z",
-   "sources": [
-    "AOL.co.uk"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Judge blocks Iowa GOP bid to revive absentee ballot signature checks",
-     "source": "AOL.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MV3VaUGloaFBaT1NDd25pM2lucEFzcjRKb1hmeU92elZFVE1Odks4T1VvZkZ1dWp2OFlJUEFQVFhXbTR4bVM2SHdkZkEzOTE0dkNXOEtYczcxeGdtMTVpa0dlZ1dKbng0LVAtRWNYM1JqUnNIOXFESU1SRQ?oc=5",
-     "published": "2027-01-01T12:02:45Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "39b746862d",
-   "region": "GB",
-   "headline": "The issues South West Devon’s MP will be focusing on in 2027",
-   "category": "politics",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T12:00:00Z",
-   "last_seen": "2027-01-01T12:00:00Z",
-   "sources": [
-    "The Moorlander"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "The issues South West Devon’s MP will be focusing on in 2027",
-     "source": "The Moorlander",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY2l5R3B1SDFJTy1ZNFJJMzhDNVI2VGV4Z3VObGQtOEZxWFJXOHdCdDR5dlZXZ2hGeUlQYVJORExfQUZCeFp2cG9kWmozUjZEaE9EUWxFUkZFRFMyWmdrRlhFeVlhcGZhQ29qaXk5S2p0NEJscWYtX0xDcFJORFdUeXdrdTRPVkxTSWtjaHlDNDltdjNYcEROMVZfbzJOTUhyaDFEalJ0TDlfS2VPcFNFeWhQd002XzFldnFRSlZvcHNob1k?oc=5",
-     "published": "2027-01-01T12:00:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "f1477dcecf",
-   "region": "GB",
-   "headline": "Never Mind the Bollards episode 12: Arif Patel – the man behind one of the UK’s biggest ever tax frauds",
-   "category": "scam",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T12:00:00Z",
-   "last_seen": "2027-01-01T12:00:00Z",
-   "sources": [
-    "Blog Preston"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Never Mind the Bollards episode 12: Arif Patel – the man behind one of the UK’s biggest ever tax frauds",
-     "source": "Blog Preston",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTEZTRGFFTlA3S1dnWmYtelVrY3JyRjJHbnBjZVdvZVp0aEdlNGVKN1M5ZU42SFZMUGd0TXpQWmhqMlBRa0VUZEQ2Umt6amMwUUxmakd1al9ZMXp5N183QXR1eTBjQjVCakdYTkFBU25QYmpQbXNqUHhtdy1uN0JBUWx3R1c0VGJIb3lyZXhvd29kQnhfVDNkekFpMmdKX1pxckd5MVY4d0REZzFBN0dMblpsYU9XV3hjLTRwRV9WSkJkVWRBajlWaGNQRjU2dlNkN0dSONIB2gFBVV95cUxQMWFKT0xYcy1EdmNLaWhJa2VLR2Exckl0dEYtSG9YLU1vSG96TXpYV1FkcXJQNjB1TXY5RHJaUXhiandoNmc3bWcybnNWZU15eGU2SXZpc0M4UVdwT244dHBfQmFySnc5RXpFaFlwMmM1WFhIb245VTZmdjIybkdFSDg2YWhncTM5TXdReWNNYUY4OU1iSnFoSWJFMVhEM29teG9TclBicGxncHF1WVBETWZrMmdQX2lmaHRQVzNyQ0Rrbi1KNkpjV0tCRk80NzlsX1V5MmgwQ0thUQ?oc=5",
-     "published": "2027-01-01T12:00:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "299dd5ea2c",
-   "region": "GB",
-   "headline": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories",
-   "category": "scam",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:56:46Z",
-   "last_seen": "2027-01-01T11:56:46Z",
-   "sources": [
-    "www.techtimes.co.uk"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "allegation",
-      "label": "Allegation, not proven"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Say \"aarop hai\" / \"allegedly\". Never present an accusation as fact, and show the source on screen."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories",
-     "source": "www.techtimes.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcE5sVzBWTVlHVnA3cU5HeXk5SjFOYjZGVjN6QjFpTEl6Zzd0UnpFSkNWSjg1ZXNKSGk3MTRDYXE0TnhxMzcxMHEyMFg4cHpaM2Z0SGNlN04wUGtOckJlMHdKMU5UWl94SnJ6Wmt4Ym03Vmd5YmQ3dmRfWEg1RjFSZUhvdThYWG44LXRpUWhBdkpYZw?oc=5",
-     "published": "2027-01-01T11:56:46Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "663bda7e7c",
-   "region": "GB",
-   "headline": "XRP surges in value as cryptocurrency market recovers after crash",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:41:03Z",
-   "last_seen": "2027-01-01T11:41:03Z",
-   "sources": [
-    "The Sun"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "XRP surges in value as cryptocurrency market recovers after crash",
-     "source": "The Sun",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGRub1d2bHF2RkV0TUxkME95ak5pZm1vX2dTTjFHX2hKdlZCWDdYZElIQ3JQOHgwSzNkUDk4bVFyMDgzSjY3UV9DbEtHSkdkcWNjbHUxOGY5QlBLTXhsYUJLSERBU0tjenljc3NKbWRsQ2NqNnpfMWpGd0FpSjJ5YTV6SnZHamhQVEdnamcyRFY3cG1UbWFaanRELVZUMzNVUEFYQQ?oc=5",
-     "published": "2027-01-01T11:41:03Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "ec0fbf4fe2",
-   "region": "GB",
-   "headline": "Britain's Lifelong Smoking Ban Begins Amid £3.9B Tax Loss Claims and Warning of 'Tobacco Turf-Wars'",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:34:25Z",
-   "last_seen": "2027-01-01T11:34:25Z",
-   "sources": [
-    "International Business Times UK"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "allegation",
-      "label": "Allegation, not proven"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Say \"aarop hai\" / \"allegedly\". Never present an accusation as fact, and show the source on screen."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Britain's Lifelong Smoking Ban Begins Amid £3.9B Tax Loss Claims and Warning of 'Tobacco Turf-Wars'",
-     "source": "International Business Times UK",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTGxvUGVKRDl1djRkZDhWUVlSX01HX2wyemE4anE1bEJEaWVUOGh4TW90OUN0RU5rMmw4VnV3MjAtSlpLVy1Ec3FGd0p5SFhic2Q4eURWWUJ3aWRyWjRXc0tKZVBKdFFXcWJsYTJFZTU4N0ZmNkg0V2ktR1gzTE44NU9VaTQ4OXpJZmkxVE5FcXE3bEJGNWUzQmJfWkItUmJrQUppWTFOZjlOMWtCZVlCdjljM2dIRFFvVXZaUGFCYUllZw?oc=5",
-     "published": "2027-01-01T11:34:25Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "7652c9d835",
-   "region": "GB",
-   "headline": "Court filings say vet group subsidiary collected pet owners’ direct debits ‘unlawfully’",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:29:18Z",
-   "last_seen": "2027-01-01T11:29:18Z",
-   "sources": [
-    "dukagjini.com"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Court filings say vet group subsidiary collected pet owners’ direct debits ‘unlawfully’",
-     "source": "dukagjini.com",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1Btak5rZE9GWVAtUEVOenAtdGNBNmk0V25hWGJ0QW54UXJ2U04waEhqNHFiX0IwRHp4bmQyWnljY1BoNXpIWTRkRkNnS0dqTVRGMUpPbG9SblJrZWRPRkkxX3d3QWd4NGFkNG8zTXZUMHlRaHJZRnJCN0FYUGlON0psRFpBMGZLMDdLaEUtQWdueUk1aGVrQ1gwZ0NHSWdPc3BGUUY0Vjk4MHFVWEFj?oc=5",
-     "published": "2027-01-01T11:29:18Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "c70046c211",
-   "region": "GB",
-   "headline": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:24:00Z",
-   "last_seen": "2027-01-01T11:24:00Z",
-   "sources": [
-    "The Guardian"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 1,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
-     "source": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSERUd3BLcF9lNUNxbko3SHdVcFJ1WWpZWjFkUFlCWmtaNlN1Ti0wMlFBSzRtODZfenhZb3lyVWVKYmxyUUJyUUZCRG8taVZ5M2ZrWm1rWDQxTnQtNmV5amRlcFFYd2xQZ2RHd3dIMGZ6V3NJZk5uWjVObHZ0RWJPT2R6Z3NtRUR6OUFQMUNzdzE5WFRGUmtV?oc=5",
-     "published": "2027-01-01T11:24:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "869cd8290d",
-   "region": "GB",
-   "headline": "Could 2027 Be the Year Investors Return to Bonds as US and UK Government Debt Offers Yields Near 5%?",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:23:05Z",
-   "last_seen": "2027-01-01T11:23:05Z",
-   "sources": [
-    "International Business Times UK"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Could 2027 Be the Year Investors Return to Bonds as US and UK Government Debt Offers Yields Near 5%?",
-     "source": "International Business Times UK",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDM5RDRlcE9FcENkelp1T3JIOEM4VFJtODhtY3FuMFp5NmRqeVdZY253QkhraUN6LVJpZlVCSjE3dlN1eGUtclpLWHpZTnRMR3RuWVJ5OXdScTVkckEtN3ZibWNGcmR0R2d4MTA4OW80SnNIYnJiSjUxeHNXcEQ4QlBBMUE?oc=5",
-     "published": "2027-01-01T11:23:05Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "35947ae6fd",
-   "region": "GB",
-   "headline": "'See You in Court, Your Majesty!' Newsom Taunts Trump as DOJ Launches Legal War Over 'No Kings' Law",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:20:35Z",
-   "last_seen": "2027-01-01T11:20:35Z",
-   "sources": [
-    "International Business Times UK"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "'See You in Court, Your Majesty!' Newsom Taunts Trump as DOJ Launches Legal War Over 'No Kings' Law",
-     "source": "International Business Times UK",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkp1X2tEQy1BbnVKZHByZnBycGRmWmJwbDgtVFdGa2tNMXVaUU1OSlJtZWgzMVdYTzUwOERELVV3aUU4LWRkMW9qSklMd1VDdzA1R3hwWFN3Vnk2c3lEV2FaOTJVYnZJOURhTVZmTDVZN2hJbUdyZFEwZ0lsU0RTZ21kWE51SGFXaEowbWt0M0JPVms?oc=5",
-     "published": "2027-01-01T11:20:35Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "3bc77ed3af",
-   "region": "GB",
-   "headline": "Warwickshire Fatal Crash: Teenager Dies and Five Arrested",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:13:00Z",
-   "last_seen": "2027-01-01T11:13:00Z",
-   "sources": [
-    "UKNIP"
-   ],
-   "safety": {
-    "level": "high",
-    "verified": false,
-    "flags": [
-     {
-      "key": "minor",
-      "label": "Involves a minor"
-     },
-     {
-      "key": "police_case",
-      "label": "Police case / probe"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Don't show or identify children involved in crime or abuse stories (Juvenile Justice Act).",
-     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Warwickshire Fatal Crash: Teenager Dies and Five Arrested",
-     "source": "UKNIP",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTE2a0FrVlJRdTlaYXo1WTk1SjFqRnZsWDdJNjlOTkZtcFA5N2t6NjVDZzdvZVY5QzJSSkdsb3Z1SWRLN043cTI4bG1UdWRtNTBKWkxPMjREV3hzMG9rS0lkWDBNMGRwZzJmd2xIWFgyQnllTXNsV2p5VjVZWkZwejFPcWtXeEJ2R2J6YlpNblprZHJEWThDZg?oc=5",
-     "published": "2027-01-01T11:13:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "7a38ace2dc",
-   "region": "GB",
-   "headline": "Environmental permit ruling: who controls chicken manure once it leaves the farm?",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:09:19Z",
-   "last_seen": "2027-01-01T11:09:19Z",
-   "sources": [
-    "Solicitor News"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Environmental permit ruling: who controls chicken manure once it leaves the farm?",
-     "source": "Solicitor News",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2w1Z3AwMnpiVFF6bUVqVzRjNndMbFJUbUswbzdLQTRLcjRJai02Q1FuQW5HY3JNOWZCYk9iNFZzeXVJRmFvSUZlRnpnMEhfblRhdzVVRzFiVWRzaHQ4OUxlS1R4T0xvXzZtSFlpS052aWhxU2k4dnpERlJ1OTZoc3ZNWQ?oc=5",
-     "published": "2027-01-01T11:09:19Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "2c47f62b42",
-   "region": "GB",
-   "headline": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:07:00Z",
-   "last_seen": "2027-01-01T11:07:00Z",
-   "sources": [
-    "The Guardian"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 1,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-     "source": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnlBcDJBb0NwNEZBazNSNkZjMEZsQWxhT2pDcjRaWVNzRHd3aVFXS0szdXFWUXJiNWRHdW1iZEhWWXg1dUo0LUd4d0pfX2ktaUlOSzZLUDNfZmZhS1NLVXlsRmktWUVVRFA3REVPQzJUaDZHWmZXQjJCMDNnT3hya2tfeTMtS1pzSktBcTBoeUV1U19oMmhQWnZ6VmhrRnBqSFdhOUhTOFV4czRVMDQxOENPaXVkZU9ZSnExNkFSM0M2WVE?oc=5",
-     "published": "2027-01-01T11:07:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "e6b3760bfd",
-   "region": "GB",
-   "headline": "UK Carbon Tax Could Lift Margins for Domestic Aluminum Recyclers",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T11:02:26Z",
-   "last_seen": "2027-01-01T11:02:26Z",
-   "sources": [
-    "Crux Investor"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "UK Carbon Tax Could Lift Margins for Domestic Aluminum Recyclers",
-     "source": "Crux Investor",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMDFONWhDdVNTMTdrYU1rc0VycU44RE9yY2N3RWtVQlBtZWhia1BBRTlvUHVPdUYxY1BsazdyazFlT1pzMnIyZkx4b3hzVlhkbzhYOXpLR080NGJiemRhZlN5UmZlZjhpZklFV3ZucW9LZk9HX0o5RkZZblZaZGE4M2RVdGRWeXJTZVEtdzRPd09ueXM1anh2WU5DYkE5TFVi?oc=5",
-     "published": "2027-01-01T11:02:26Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "9d033593ec",
-   "region": "GB",
-   "headline": "Energy bills rise for millions as price cap jumps by 26%",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T10:43:50Z",
-   "last_seen": "2027-01-01T10:43:50Z",
-   "sources": [
-    "BBC"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 1,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Energy bills rise for millions as price cap jumps by 26%",
-     "source": "BBC",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Q2I3N2k5eWtlb2thYXM5M3dncnVCVHk2MGhQVDR2S25DT2hLN3RZNnJZejZFZU85dkhtWUJ2U05WYjBmNTVXNG1UZDZPMWJMSHRxNV9BelF0a0k?oc=5",
-     "published": "2027-01-01T10:43:50Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "233824892e",
-   "region": "GB",
-   "headline": "Elizabeth Holmes trial verdict live – What next for Ex-Theranos CEO found GUILTY of duping investors in fraud case",
-   "category": "scam",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T10:40:44Z",
-   "last_seen": "2027-01-01T10:40:44Z",
-   "sources": [
-    "The Sun"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "A court has convicted someone here: you can say so, but name the court and date."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": true
-   },
-   "items": [
-    {
-     "title": "Elizabeth Holmes trial verdict live – What next for Ex-Theranos CEO found GUILTY of duping investors in fraud case",
-     "source": "The Sun",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdFRuN0w2UGxLWHQ0Q1VtOW9HY2JjZEtyRW1tV1V0eHRSSk12Z2ZtWjYtc0RGN0E2UTZraVFLTDZQY3FGb09QMjdPNTRkd1c3MVZEVHkwampoQ0RabHpKcS13T3RRVkU3Q0dlcWpESmE3S01za3NWN3lPNDdyUUZ5Szg0VmJZalJwX0ppSWl5U08zT3Iyd21aeEM0TkxXOEN6XzRsdGVtbmI?oc=5",
-     "published": "2027-01-01T10:40:44Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "b8935df400",
-   "region": "GB",
-   "headline": "SRA takes Carter-Ruck privilege fight to Supreme Court",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T10:39:12Z",
-   "last_seen": "2027-01-01T10:39:12Z",
-   "sources": [
-    "The Law Society Gazette"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "SRA takes Carter-Ruck privilege fight to Supreme Court",
-     "source": "The Law Society Gazette",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGtjSklTZDVwa1VXaG5hYW5sVUFYX1BhQ0kzcjQ2U2pyOW0tSmtYazVfeXZLYlB2VmRwS3VJTWwzUlJTNWoxNnhkLWViaDhwXzFTM0FnbGJIbGRhVU41eVFFbkg5Tml0OHRsNUVmTC0xdzNGekotZ1NHMldzSXpsWU1jZTJMcUJOOFZnMmFjc0hYTWFMdEJSRmV3?oc=5",
-     "published": "2027-01-01T10:39:12Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "3a6f1a300a",
-   "region": "GB",
-   "headline": "DWP State Pensioners warned £1 Winter Fuel Payment mistake can cost them £300",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T10:32:00Z",
-   "last_seen": "2027-01-01T10:32:00Z",
-   "sources": [
-    "The Mirror"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "DWP State Pensioners warned £1 Winter Fuel Payment mistake can cost them £300",
-     "source": "The Mirror",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0azdtZDdmZFZTWVZmR1pMMXR1alFfZFZXRFF4YmFBVFZMMUU5Z2xUcVh3UmljTkIydVpXLTBNdWpQUmdraTYwQ0dyOTBnSjc1QUNBWlBzRWc5SGQxVEZIaWlienh0b3NJbXhUSEVqZDBGNXRtYVdFMdIBfkFVX3lxTE40TGhoZ2VkX2hkVlphRTlpTE1ITmR1MnVUWHNoUFo3YUVtTGt3cXBZQ0sybnZFM0MzQUp6T0FLOWxZYm1jMGFib0Q4Q19FanB5c0Q5Q2hVaXBtWWMyZDRNbWFRdTZVaWFHS3I3b2l1eVBzWlE2YUxRczhUNnZGZw?oc=5",
-     "published": "2027-01-01T10:32:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "8ab0291d87",
-   "region": "GB",
-   "headline": "Savers with £20,000 warned over 'confusing' tax change in 2027",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T10:30:00Z",
-   "last_seen": "2027-01-01T10:30:00Z",
-   "sources": [
-    "Chronicle Live"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Savers with £20,000 warned over 'confusing' tax change in 2027",
-     "source": "Chronicle Live",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHJNRW9LZmtJWjRBYW9SWU1FbFlnYy1sWktsNjM0WVowWl9vQ3YzNjM2emlrUzNnVVMxN1NuZTNiTkRZS3lIUkFwT3dTU0stN0VMV1pmTm1IZG4tcm82LW5MeWswRjgwRmtIWV9JS3BOMDFSN2F3QjZlMUVMUkxvT0l6aGhKamR5aUJEMXJsRVVWaXMycXhNTEJVb9IBoAFBVV95cUxQUVVyUjU2QXhZNGplaGFIVGdLZUxxTEZqTVhGck5EdFZ1OTgyMGlIa3ZXcVpsMWx4R25paklyNXhIbEdfMWFjZ0ZCRjJZWkg0LTV1Umtkd3lQcU5aSVBoaEpxSnNWMW15Y05ISHYzWWlWdFkwYVNBNmhkSHpwU1hjQ3JDUUI4bDhLcWpFdHJsYkJ3VVh0N3FnU0dsc2F4Nk5r?oc=5",
-     "published": "2027-01-01T10:30:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "9de8377b17",
-   "region": "GB",
-   "headline": "Half a million pensioner households could pay hundreds more in tax from April",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T10:08:44Z",
-   "last_seen": "2027-01-01T10:08:44Z",
-   "sources": [
-    "AOL.co.uk"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Half a million pensioner households could pay hundreds more in tax from April",
-     "source": "AOL.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbHl0dUtRRWxsZ01xSWM5bHBKLVlvN2ljdGZJaFJZdzZ1eUhQaFRxMjFGdXdqcG5uNEZoaU5aMTNYLXlVeDJ6XzhRZHFZU3ZEZUZhdHdaWDZiV3dLRGRWd2hGRjBzSEV0eExRWW45Vnc2Y0x0QWlfTHhnUUdLMXFSYlJnQ2owUHNhS2FrTDVR?oc=5",
-     "published": "2027-01-01T10:08:44Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "c86382270e",
-   "region": "GB",
-   "headline": "Major British high street bank is moving over 2million customers to rival TODAY",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T10:00:00Z",
-   "last_seen": "2027-01-01T10:00:00Z",
-   "sources": [
-    "The Sun"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Major British high street bank is moving over 2million customers to rival TODAY",
-     "source": "The Sun",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWk5jWWJ2WUVxaElsOVZCdllrM08zdF9JSDhaMmhtVG9RbzJnRnNidWp3MTU3YUlmVURFVndSRFRlQlNiWFc4T3lqMnVXNlJjSHRlQmdHSWx1VC1MOTdDMXB4MzdVRTdUbnRLYktLZ0JOSUEzeExmN01qWVh6QjdBdA?oc=5",
-     "published": "2027-01-01T10:00:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "040e0cb9b7",
-   "region": "GB",
-   "headline": "HMRC confirms 26 key tax dates and changes for 2027 - full list",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:56:00Z",
-   "last_seen": "2027-01-01T09:56:00Z",
-   "sources": [
-    "Birmingham Live"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "HMRC confirms 26 key tax dates and changes for 2027 - full list",
-     "source": "Birmingham Live",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdE10aFV2X1U4OWVqWWNBczkzaDVEWURqNm9Sc3FLN2pKUDJXbjlSTGUwNURwNWhSMzhqTzk2NnFvcXlCcWt5cXdGeXU1WThOSHhzb29qazFhb2JnLVI3MmdTUDBHX3g5MXExdWVDTGVNUkNPdDBtQ0ExeXlqVmZReTVtdmVtbHNITWxaV0xXb9IBlAFBVV95cUxNTFV6OTlZaS1sd0ZEY2ZsdHo3T19qYl9wSVRGVzl1dVlPWklPU1k5WkVQZkdzVXpIbENLUjJycktrTkNDSUhELXBNbnp4VVV3T08yOVN6UnZIWlBRNDRaWjdHUDRGV0tPUGNRUmkxQ0czOU92TTI2OElXZDlIWkZHRHlsR3JlYXFVdUcxemJnR2w3MklN?oc=5",
-     "published": "2027-01-01T09:56:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "ac5bd0ac45",
-   "region": "GB",
-   "headline": "Labour approves ‘historic’ 18% pay deal for GWR train drivers",
-   "category": "politics",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:54:08Z",
-   "last_seen": "2027-01-01T09:54:08Z",
-   "sources": [
-    "The Times"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Labour approves ‘historic’ 18% pay deal for GWR train drivers",
-     "source": "The Times",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX09SMjF2aU5ZY2hGMk5Ra3JkdG9LYzlmS25VbGZIWjZtQ2RPTEhwdGJhOGxSQUtoMUZLOTMtdHJXaEpncExfLUZRb3N6ejFvWGt6X2x1YVQ3RzJ5ODJCcWRqdkE2S1M5a1J6dlp4dHdSZVBkSUktVy1fMzRockxBb3ZTMmtzS0hCY3NWOFg5X3VVN1U?oc=5",
-     "published": "2027-01-01T09:54:08Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "95d5d1dcc6",
-   "region": "GB",
-   "headline": "Global Conflicts and Elections Shape the World in 2027",
-   "category": "politics",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:48:03Z",
-   "last_seen": "2027-01-01T09:48:03Z",
-   "sources": [
-    "cwibc.co.id"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [
-     {
-      "key": "election",
-      "label": "Election"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Don't spread unverified claims about voting or results. Check Election Commission updates."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Global Conflicts and Elections Shape the World in 2027",
-     "source": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZlVUWHJuYjlncWtJUXJEU1lfYnlWbU1EREJYcE1WWnBINjZHSklwLS1VNGdJS1pSdmJkRlVoQXNBM3R1RXJhRzNyZmstV0JScjBCZGNnUTNTRVdJck85WmtIR0E?oc=5",
-     "published": "2027-01-01T09:48:03Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "a2e3826f86",
-   "region": "GB",
-   "headline": "Labour council tells people to stay warm by eating curry as Storm Eric's snow and -10C chill could hit UK",
-   "category": "politics",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:40:09Z",
-   "last_seen": "2027-01-01T09:40:09Z",
-   "sources": [
-    "GB News"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Labour council tells people to stay warm by eating curry as Storm Eric's snow and -10C chill could hit UK",
-     "source": "GB News",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXpQSmFQdFM2Q0g2ZG1QajVfVlBxT2E4SnVKNk8zYV82TDc3VFNYVnY4LW1BZUtrMDhvRGlaUmFUb2xwQzE2ZlhFVHJDd2ItQmFwOXJGdXNfemVBd1U0XzhubXNrV0ZnLUtkU1pBNnlTa3FfREpmMmxEblZpYWVRcGFyYnc?oc=5",
-     "published": "2027-01-01T09:40:09Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "693a72847e",
-   "region": "GB",
-   "headline": "Desjardins economist sees no 2027 rate hikes as Canadian mortgage costs rise",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:32:59Z",
-   "last_seen": "2027-01-01T09:32:59Z",
-   "sources": [
-    "JournalArta"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Desjardins economist sees no 2027 rate hikes as Canadian mortgage costs rise",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTR1R3J1bmF3UktnRVMyTmdHc1MtbzZwN1VHSnpkQWxUODA0OUcwVW1nWjlCWW8xLVVWNTd1VGZSTUhTZUs5QkFOSFNaQnV3UnVsc1RQMFEtWlBLdFVSYWIycjlCRFdiazZPZTIyb3RNX3Bid0JwWHNkaHFVT2VtcVZtaF9YQWRVekJ4dElvSFBraG1zNU0xZ25zSXF3MDA3TmZjc0FDdWRJTnluVmVrMEtfOEpYdw?oc=5",
-     "published": "2027-01-01T09:32:59Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "f7876a81c6",
-   "region": "GB",
-   "headline": "Preparatory Hearing Ruling Quashed: What Went Wrong?",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:29:11Z",
-   "last_seen": "2027-01-01T09:29:11Z",
-   "sources": [
-    "Solicitor News"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Preparatory Hearing Ruling Quashed: What Went Wrong?",
-     "source": "Solicitor News",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMZ2FmOEhMY0twcU5QV0ZkWnRNbEMxTWVsR3lKSE8yaV9GemdtbTU0UlpsWW0xUWozNGVyc2VCYW5taTlHY1A0WFIxelhZNGRQak5xNUNhcE5ObW1pSENyR3VHcWNFeENuVnc4MkU3bFRxUEVZZkRjUHNRWHo?oc=5",
-     "published": "2027-01-01T09:29:11Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "5e4285eb41",
-   "region": "GB",
-   "headline": "Lloyds shares: could a Bank of England interest rate rise send the share price soaring in 2027?",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:27:00Z",
-   "last_seen": "2027-01-01T09:27:00Z",
-   "sources": [
-    "Yahoo Finance UK"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [
-     {
-      "key": "market",
-      "label": "Money / markets"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Add 'not financial advice'. Don't tell viewers to buy or sell."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Lloyds shares: could a Bank of England interest rate rise send the share price soaring in 2027?",
-     "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNm5SejNrZFMzQUpZbXlrRmd0UDRzTFoteVZJOFRoOTF4TjJ3dXlpR0dWa253bEVSREltZHBkMTZ0bGVBZWtNb3dRanJYSHJYeG1xRUxCcTlJZVNDLTBKSlJsMW1MRUxTVUdTSlZqemJfcDdrQUZXZnVKcEE3REtTMFRlOWkySl83?oc=5",
-     "published": "2027-01-01T09:27:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "e7b0b29b36",
-   "region": "GB",
-   "headline": "The number of migrants who arrived in the UK in 2026 after crossing the English Channel was the lowest annual total for six years, Home Office data has confirmed.\n\nThere were 25,636 arrivals over the past 12 months, down 38% from 41,472 in 2025.\n\nThe drop in the annual figure was expected, as for much of 2026 crossings had been tracking below levels seen in recent years.\n\nNo migrants have made the journey over the Channel since December 8.\n\nThe total for 2026, which was confirmed on Friday, is the lowest for a calendar year since 2020, when the figure stood at 8,466.\n\nIt is also well below the record 45,774 migrants who arrived in 2022.\n\nPrime Minister Andy Burnham told the Press Association this week that the fall in crossings is due to “the hard work of this Government, our Border Security Command and better partnerships with our international partners”.\n\nHe added: “No-one should be getting on a small boat to cross the Channel illegally.\n\n“Now, we need to make the small boats busines",
-   "category": "politics",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:09:30Z",
-   "last_seen": "2027-01-01T09:09:30Z",
-   "sources": [
-    "Facebook"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "The number of migrants who arrived in the UK in 2026 after crossing the English Channel was the lowest annual total for six years, Home Office data has confirmed.\n\nThere were 25,636 arrivals over the past 12 months, down 38% from 41,472 in 2025.\n\nThe drop in the annual figure was expected, as for much of 2026 crossings had been tracking below levels seen in recent years.\n\nNo migrants have made the journey over the Channel since December 8.\n\nThe total for 2026, which was confirmed on Friday, is the lowest for a calendar year since 2020, when the figure stood at 8,466.\n\nIt is also well below the record 45,774 migrants who arrived in 2022.\n\nPrime Minister Andy Burnham told the Press Association this week that the fall in crossings is due to “the hard work of this Government, our Border Security Command and better partnerships with our international partners”.\n\nHe added: “No-one should be getting on a small boat to cross the Channel illegally.\n\n“Now, we need to make the small boats busines",
-     "source": "Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORngtSTlDUHNNZnRydml5Vl9MVDRFVGpKVjAxR3lzUHZUMWhXWnpVbDEzUF9fbG5US01jbFM4MW9wcEJzU2Rtc3E2Q3pVbXF2Tzk1azBxeE12eHJDeFp4TTloa3lDTWItSWVtb3lIZDl3OEVIUWJ2ZGl0aEVybnphRkZiQUswSWgzMEJDcFZFZ3FrR1QtU3QyZjdibWpWcURISlU3V19sNXpPOE9uUGlVZTROdUdEbFg1ZXYwRzJINjVqMXdvY3JYdkM4ZGVDb1NTa1hpQ0pPRUxQZmZGM29XN21LSFJvQ2c?oc=5",
-     "published": "2027-01-01T09:09:30Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "2d5d91158e",
-   "region": "GB",
-   "headline": "Andy Burnham confirms 4 tax changes for pensions, savings, landlords in 2027",
-   "category": "paisa",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T09:01:00Z",
-   "last_seen": "2027-01-01T09:01:00Z",
-   "sources": [
-    "Birmingham Live"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Andy Burnham confirms 4 tax changes for pensions, savings, landlords in 2027",
-     "source": "Birmingham Live",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTJ6TzQwei12TXN3ZHFWWTgzdnZQd05xNlFaeTNzS2FkN05fZWRHYzlxSlV2MUNBY19CM2Z5MjZPMGpOamhOT1JVY0ttMkVnUUlkdHRGS2FWOXo4YVdwdnJDWTVPcExXWnFTTUY4VFpvajZGUWJaRlBsUDFtTkpJUW1jTHQzRWhYWFhIZnVHMnpvMXPSAZgBQVVfeXFMUEtYazg2U1dOcU9ocXdzdTh3ZzhLdXd5bG5EQ3N4Z24zWVQ5dzJaUHgweFZlR3hnakNrX3oyRlRFb2RjVHVtSWNibGZaWE1BQlQ0SHBhalZfaGhfbUV5NjVVaUp1cFM1b1NSYzFieXIwbENvb1l4SWoxajhFMU9rZVA0M2dxOW5GUlEtYkRJOHlLM2VqWjZIMzU?oc=5",
-     "published": "2027-01-01T09:01:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "abd33df2de",
-   "region": "GB",
-   "headline": "China court declares main Evergrande property unit bankrupt",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T08:51:49Z",
-   "last_seen": "2027-01-01T08:51:49Z",
-   "sources": [
-    "Yahoo Finance UK"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "China court declares main Evergrande property unit bankrupt",
-     "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDc4eTBKYzF5eld3YktaMVRNQXZuREN4clFPOGhSd3JsYUVsTml0dmVXa0U5bkU0NHVTTHg3b2N4OHFQWXRKQTgtTEo5ZW9ZYUNhTTVkRUFGQVVaNWRYZnFianZBWDhYTkNpdHZ5U2xYbUV3ckpZMmYyRFdvbTQxX3FSVWg4SkVUR3lackFB?oc=5",
-     "published": "2027-01-01T08:51:49Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "59a77e792e",
-   "region": "GB",
-   "headline": "High Court stops IEBC from signing Sh14.3bn 2027 election technology tender",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T08:46:50Z",
-   "last_seen": "2027-01-01T08:46:50Z",
-   "sources": [
-    "London School of Business and Research (LSBR)"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     },
-     {
-      "key": "election",
-      "label": "Election"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly.",
-     "Don't spread unverified claims about voting or results. Check Election Commission updates."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "High Court stops IEBC from signing Sh14.3bn 2027 election technology tender",
-     "source": "London School of Business and Research (LSBR)",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVc0S1JYOG42bXZhMGZYLWYwa0ZPVmEtVEJ1YWM1MW5xbGhnYTZwWWNvajNxN2NORDR0VEx4R2ZRSy1kckppcU9iekdWQXVDUXZvYWFoTE1rQ01wZ0FUSFM0RlhqM1hEV2JnWmhjckpPNWo1SXAtUzNQbktFdTB1dUFYNmRfa0hrUFpBQk1PVGdaYjVVd0JIeHBnb1AwSXlxalE?oc=5",
-     "published": "2027-01-01T08:46:50Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "7504d78f3a",
-   "region": "GB",
-   "headline": "Missing mom's boss ‘probed over a $43M fraud’ as sleuths seek LinkedIn clues",
-   "category": "scam",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T08:33:34Z",
-   "last_seen": "2027-01-01T08:33:34Z",
-   "sources": [
-    "The Sun"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Missing mom's boss ‘probed over a $43M fraud’ as sleuths seek LinkedIn clues",
-     "source": "The Sun",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ0l2czJPRzQ0U3lqZXRLWldyN0VTNXVYUktVaFBXcGtkZjlJZ0RRd1d4LVB1cW1jaVNNT2VxSllLRHBRQnV6clVGSF9xVzFfMlUxTGdjY2NpY3VwaHpua0hoSE9uYlRyYThqUjNxSHBPR3NhS3ltM3NleW9LTU5senhTeERIbnRPMm5OenVrTWRfemJacnNCdHIyRG5FR3FsZWkwT1B3?oc=5",
-     "published": "2027-01-01T08:33:34Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "3b92e9cdfd",
-   "region": "GB",
-   "headline": "Getty v. Stability AI: UK Court on AI Model weights and copyright| SCC Times",
-   "category": "court",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T08:30:12Z",
-   "last_seen": "2027-01-01T08:30:12Z",
-   "sources": [
-    "SCC Online"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Getty v. Stability AI: UK Court on AI Model weights and copyright| SCC Times",
-     "source": "SCC Online",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmFPZElIWnBDVUdtelZ2TWl4ZEFGYmg0cVltQktIWm1jZlljWGVtdXlwZUtsVXBQdFkwR2JUdUxFVHVPTFBCOFdWeTd4Qm9LRW5IZUxUY05CQUZhM1JCV0RNRUtuTG9MeU8yS25ERlM5OTZyX2F2TmFuNFFqcnpla1RnWWNkYkJpUFpSay1hakZqRC1YampFNVdqVUFQbFh1RWhQLQ?oc=5",
-     "published": "2027-01-01T08:30:12Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "b497fd0ca0",
-   "region": "GB",
-   "headline": "DWP update on 'expanded' fraud checks for Universal Credit with new restrictions",
-   "category": "scam",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T08:26:00Z",
-   "last_seen": "2027-01-01T08:26:00Z",
-   "sources": [
-    "The Mirror"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "DWP update on 'expanded' fraud checks for Universal Credit with new restrictions",
-     "source": "The Mirror",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50ekQzN2pjdzBMS2lKaVo0Wmt3MkY5YmMzdEducEhYMHAwUDdjbThLYmNzWDFjSEhnR3o2UmdZeTNfamt6R0lfSkh4SFN0TVNrbFNZbFNIdHdaem5od3E0X2ViLThlZ3Zoc0dBUC1PaGNSWExLekt3Uk5SQWbSAYIBQVVfeXFMT2JzVmpVanczQ0Y1aFpwZWRtWjdoMlJIdzF4YU50clduTjBROUcxaDFOQjY2V01vNjJ5TnhnN2hvcE1qc0lZbUNrRXlJWXlsNmRic29oTXZVdUpScjlwWlhicEVGLU0tWmhXTC1hT0pIcXRHN2p0UDN5RW5OY2F0VHEzQQ?oc=5",
-     "published": "2027-01-01T08:26:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "709c9c386b",
-   "region": "GB",
-   "headline": "The Prime Minister is wasting no time bringing in new changes for the UK this year",
-   "category": "politics",
-   "score": 5,
-   "label": "normal",
-   "first_seen": "2027-01-01T08:17:35Z",
-   "last_seen": "2027-01-01T08:17:35Z",
-   "sources": [
-    "Facebook"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "The Prime Minister is wasting no time bringing in new changes for the UK this year",
-     "source": "Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM3JiaEFZaU9UWVNfdU0tYW53YndyTUp5Y3Z2VXNHblNpZ2RWMWhCUGJRV1ZnU090LXlMa2YwUTVCajFPZDNDdTcybGhrSEMwTmN1bEJmeFc5SElrbThFTTg1TkhvZzVReVRnQzdNWHFNeFlpdF9oSm15RFNBb3k2OVhlZVN2b2o1TDlOZmRkVmFoTTJITUl5emc2VkR6aHY0ME92YkRXbnFoU2RzR1FaY0l2NWYwVTJjczQxdHV1OTd3ZTdnNVd6Wkt0X3JuQzA3b29ucDBkOGhlYjJ4SzJ3OERoRHYtUWc?oc=5",
-     "published": "2027-01-01T08:17:35Z"
     }
    ],
    "ai": null
@@ -3680,16 +2609,878 @@
    "ai": null
   },
   {
-   "id": "47352a8e15",
+   "id": "946577eda3",
    "region": "GB",
-   "headline": "Labour torn apart on live TV as devastated Brit forced to close business after 40 years",
-   "category": "politics",
-   "score": 5,
+   "headline": "State pensioners could get £5,573 a year income boost while cutting inheritance tax bills",
+   "category": "paisa",
+   "score": 4,
    "label": "normal",
-   "first_seen": "2026-12-31T07:55:00Z",
-   "last_seen": "2026-12-31T08:11:00Z",
+   "first_seen": "2027-01-01T12:42:00Z",
+   "last_seen": "2027-01-01T12:42:00Z",
    "sources": [
-    "Daily Express",
+    "Birmingham Live"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "State pensioners could get £5,573 a year income boost while cutting inheritance tax bills",
+     "source": "Birmingham Live",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRFd2WFpEcndlX3dlMFhLSHZfSDJCcjAwcDBQZExXS2xXeUJGUUlFWEkxYmZUWXBMRVg2RjRiZGE5eWxaMXdORGw4VDhiajhEOUFEQ2pfMzgyRE5VNndJZWpuMnN4dXNIS0FQZ21YYmdQeWVfZGplQlFZZ3BsaEUyWnVESHMzUXB3V0F4d1dsTW9lcXlKYXhyY19B0gGfAUFVX3lxTE9lT3VaVFB3NlExdHVXMS1RTnZ5bTE2X3d6SXpQQWEwdkhGdjFfTmZ3WEtad1kySFY1dTU4YzYtZzlVaUw0VGRXTFJLQnhhSWdKVTR1ZTUzNE02M0hSRVNkak5jQkluTXlUSmVwc2F0OGZrcGRWaVpBQXFzRE1CVXVlMjNBMFZnTGhSQ29XUlVmOUdET2hrVmZ0OFRIUE81QQ?oc=5",
+     "published": "2027-01-01T12:42:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "bd8c9b03f9",
+   "region": "GB",
+   "headline": "Man arrested after fireworks narrowly miss party-goers and police on Newcastle's Bigg Market",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T12:39:00Z",
+   "last_seen": "2027-01-01T12:39:00Z",
+   "sources": [
+    "Chronicle Live"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "police_case",
+      "label": "Police case / probe"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Man arrested after fireworks narrowly miss party-goers and police on Newcastle's Bigg Market",
+     "source": "Chronicle Live",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1dIVE5pOEtMUEJ5alB2SFFVeVk3U3gwcHpreGZTRE9WZXVtUnFsVWYwRk42Y25XYklnN19mQl9XbnNqTjBQOXFBb0Y5bHB0UWJhMjBCSko2azZOaFBnMU5XSVE4WDlMUXFoY0FiVlZXbXFwMmRSdmQxR1VlcGRZNkNydjFVRVEtd01pVGJESUZyQ2g5bnVZQ2tCbW11OUJi0gGmAUFVX3lxTE1TN0hhdjgzNThEQTIwSTljLXZ5YWc0M19EeXlmNHI2MWt6Y19wb0k4OEZwMVpYaXAwX1hWNTBGWDB1V2RLeG1EdndpVDJYaWhtRktWMHlQWGd0QjJhVUd3ZVhDN1VSNEhaMXI0S3UtaUFKRVE0M0NEM0Fta1lKSi1oSldSOU9DS0FqSTNBeV9nNEg3SWQyQU4yLXdyeGVqN0JVLUp2WGc?oc=5",
+     "published": "2027-01-01T12:39:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "c5ad3409c0",
+   "region": "GB",
+   "headline": "What you should do about ominous stock market 'death cross' signal",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T12:25:16Z",
+   "last_seen": "2027-01-01T12:25:16Z",
+   "sources": [
+    "This is Money"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "violence",
+      "label": "Death / violence"
+     },
+     {
+      "key": "market",
+      "label": "Money / markets"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "No graphic visuals or jokes about victims. Satire only about the system, never the victims.",
+     "Add 'not financial advice'. Don't tell viewers to buy or sell."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "What you should do about ominous stock market 'death cross' signal",
+     "source": "This is Money",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGM3TEFGV3BPaUY4c09ucndGX3dGUUJVV3RZNFpubFJ0ZEhqNFo3UTBVTG1KallrZzZlUk5ESTQxclBhSDZYTWhnOEhXQkJ3SFRnZ2RLNjRXdGF5SFNGOVBJc0o2clpibW0zS2hoQmVkNTBxUmhZcktXZGxpLVBaYWlGVGN5UGJOSmZvb1pSMXdUOG1pdFNIUW1VLWR2cXJMV0pxanctc2E?oc=5",
+     "published": "2027-01-01T12:25:16Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "b18cf706f3",
+   "region": "GB",
+   "headline": "CEO Falls for Elaborate Phishing Scam After Recognising His Former Mentor in a Fake Video Call",
+   "category": "scam",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T12:15:10Z",
+   "last_seen": "2027-01-01T12:15:10Z",
+   "sources": [
+    "www.techtimes.co.uk"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "CEO Falls for Elaborate Phishing Scam After Recognising His Former Mentor in a Fake Video Call",
+     "source": "www.techtimes.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEhuU3BSR1lvclJZQ011TzRnYW0tQ1BBZUtHSDRTNHBlQVhERUpSeFhkWnQ0dGh5UFp4VWcxR0djZ284Mk5TcFZuS1BLaUJtcFRhY0NMWEtoc0thUGpnRzRLMEVmTFJhMFpKbVZmWkxNYTZTbWtYZ0xHMkxIQmhYeXV5aHVZX29kZmNj?oc=5",
+     "published": "2027-01-01T12:15:10Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "89372639b4",
+   "region": "GB",
+   "headline": "Why 2027 could be most dramatic year yet for Trump from Nato snub, MORE tariffs chaos & new military ops",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T12:07:30Z",
+   "last_seen": "2027-01-01T12:07:30Z",
+   "sources": [
+    "The Irish Sun"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Why 2027 could be most dramatic year yet for Trump from Nato snub, MORE tariffs chaos & new military ops",
+     "source": "The Irish Sun",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HUnFhRnp1VkN6N2hjZFN5RmctWmtodW5WSzFzS3ZfTVF2MjVYVVZhXzdHQ0NwMGw4eHJZS0tsWm5aRjZzck02Q3BkVFVIZGZUNk1lRmJvU0pYN3VwcVQ4eGZpV3I1RkdSdU5fblp4T2NVQXhNd3ExeDR3?oc=5",
+     "published": "2027-01-01T12:07:30Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "c39f2f8276",
+   "region": "GB",
+   "headline": "Judge blocks Iowa GOP bid to revive absentee ballot signature checks",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T12:02:45Z",
+   "last_seen": "2027-01-01T12:02:45Z",
+   "sources": [
+    "AOL.co.uk"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Judge blocks Iowa GOP bid to revive absentee ballot signature checks",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MV3VaUGloaFBaT1NDd25pM2lucEFzcjRKb1hmeU92elZFVE1Odks4T1VvZkZ1dWp2OFlJUEFQVFhXbTR4bVM2SHdkZkEzOTE0dkNXOEtYczcxeGdtMTVpa0dlZ1dKbng0LVAtRWNYM1JqUnNIOXFESU1SRQ?oc=5",
+     "published": "2027-01-01T12:02:45Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "39b746862d",
+   "region": "GB",
+   "headline": "The issues South West Devon’s MP will be focusing on in 2027",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T12:00:00Z",
+   "last_seen": "2027-01-01T12:00:00Z",
+   "sources": [
+    "The Moorlander"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "The issues South West Devon’s MP will be focusing on in 2027",
+     "source": "The Moorlander",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY2l5R3B1SDFJTy1ZNFJJMzhDNVI2VGV4Z3VObGQtOEZxWFJXOHdCdDR5dlZXZ2hGeUlQYVJORExfQUZCeFp2cG9kWmozUjZEaE9EUWxFUkZFRFMyWmdrRlhFeVlhcGZhQ29qaXk5S2p0NEJscWYtX0xDcFJORFdUeXdrdTRPVkxTSWtjaHlDNDltdjNYcEROMVZfbzJOTUhyaDFEalJ0TDlfS2VPcFNFeWhQd002XzFldnFRSlZvcHNob1k?oc=5",
+     "published": "2027-01-01T12:00:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "f1477dcecf",
+   "region": "GB",
+   "headline": "Never Mind the Bollards episode 12: Arif Patel – the man behind one of the UK’s biggest ever tax frauds",
+   "category": "scam",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T12:00:00Z",
+   "last_seen": "2027-01-01T12:00:00Z",
+   "sources": [
+    "Blog Preston"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Never Mind the Bollards episode 12: Arif Patel – the man behind one of the UK’s biggest ever tax frauds",
+     "source": "Blog Preston",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTEZTRGFFTlA3S1dnWmYtelVrY3JyRjJHbnBjZVdvZVp0aEdlNGVKN1M5ZU42SFZMUGd0TXpQWmhqMlBRa0VUZEQ2Umt6amMwUUxmakd1al9ZMXp5N183QXR1eTBjQjVCakdYTkFBU25QYmpQbXNqUHhtdy1uN0JBUWx3R1c0VGJIb3lyZXhvd29kQnhfVDNkekFpMmdKX1pxckd5MVY4d0REZzFBN0dMblpsYU9XV3hjLTRwRV9WSkJkVWRBajlWaGNQRjU2dlNkN0dSONIB2gFBVV95cUxQMWFKT0xYcy1EdmNLaWhJa2VLR2Exckl0dEYtSG9YLU1vSG96TXpYV1FkcXJQNjB1TXY5RHJaUXhiandoNmc3bWcybnNWZU15eGU2SXZpc0M4UVdwT244dHBfQmFySnc5RXpFaFlwMmM1WFhIb245VTZmdjIybkdFSDg2YWhncTM5TXdReWNNYUY4OU1iSnFoSWJFMVhEM29teG9TclBicGxncHF1WVBETWZrMmdQX2lmaHRQVzNyQ0Rrbi1KNkpjV0tCRk80NzlsX1V5MmgwQ0thUQ?oc=5",
+     "published": "2027-01-01T12:00:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "299dd5ea2c",
+   "region": "GB",
+   "headline": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories",
+   "category": "scam",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:56:46Z",
+   "last_seen": "2027-01-01T11:56:46Z",
+   "sources": [
+    "www.techtimes.co.uk"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "allegation",
+      "label": "Allegation, not proven"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Say \"aarop hai\" / \"allegedly\". Never present an accusation as fact, and show the source on screen."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories",
+     "source": "www.techtimes.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcE5sVzBWTVlHVnA3cU5HeXk5SjFOYjZGVjN6QjFpTEl6Zzd0UnpFSkNWSjg1ZXNKSGk3MTRDYXE0TnhxMzcxMHEyMFg4cHpaM2Z0SGNlN04wUGtOckJlMHdKMU5UWl94SnJ6Wmt4Ym03Vmd5YmQ3dmRfWEg1RjFSZUhvdThYWG44LXRpUWhBdkpYZw?oc=5",
+     "published": "2027-01-01T11:56:46Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "663bda7e7c",
+   "region": "GB",
+   "headline": "XRP surges in value as cryptocurrency market recovers after crash",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:41:03Z",
+   "last_seen": "2027-01-01T11:41:03Z",
+   "sources": [
+    "The Sun"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "XRP surges in value as cryptocurrency market recovers after crash",
+     "source": "The Sun",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGRub1d2bHF2RkV0TUxkME95ak5pZm1vX2dTTjFHX2hKdlZCWDdYZElIQ3JQOHgwSzNkUDk4bVFyMDgzSjY3UV9DbEtHSkdkcWNjbHUxOGY5QlBLTXhsYUJLSERBU0tjenljc3NKbWRsQ2NqNnpfMWpGd0FpSjJ5YTV6SnZHamhQVEdnamcyRFY3cG1UbWFaanRELVZUMzNVUEFYQQ?oc=5",
+     "published": "2027-01-01T11:41:03Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "ec0fbf4fe2",
+   "region": "GB",
+   "headline": "Britain's Lifelong Smoking Ban Begins Amid £3.9B Tax Loss Claims and Warning of 'Tobacco Turf-Wars'",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:34:25Z",
+   "last_seen": "2027-01-01T11:34:25Z",
+   "sources": [
+    "International Business Times UK"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "allegation",
+      "label": "Allegation, not proven"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Say \"aarop hai\" / \"allegedly\". Never present an accusation as fact, and show the source on screen."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Britain's Lifelong Smoking Ban Begins Amid £3.9B Tax Loss Claims and Warning of 'Tobacco Turf-Wars'",
+     "source": "International Business Times UK",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTGxvUGVKRDl1djRkZDhWUVlSX01HX2wyemE4anE1bEJEaWVUOGh4TW90OUN0RU5rMmw4VnV3MjAtSlpLVy1Ec3FGd0p5SFhic2Q4eURWWUJ3aWRyWjRXc0tKZVBKdFFXcWJsYTJFZTU4N0ZmNkg0V2ktR1gzTE44NU9VaTQ4OXpJZmkxVE5FcXE3bEJGNWUzQmJfWkItUmJrQUppWTFOZjlOMWtCZVlCdjljM2dIRFFvVXZaUGFCYUllZw?oc=5",
+     "published": "2027-01-01T11:34:25Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "7652c9d835",
+   "region": "GB",
+   "headline": "Court filings say vet group subsidiary collected pet owners’ direct debits ‘unlawfully’",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:29:18Z",
+   "last_seen": "2027-01-01T11:29:18Z",
+   "sources": [
+    "dukagjini.com"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Court filings say vet group subsidiary collected pet owners’ direct debits ‘unlawfully’",
+     "source": "dukagjini.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1Btak5rZE9GWVAtUEVOenAtdGNBNmk0V25hWGJ0QW54UXJ2U04waEhqNHFiX0IwRHp4bmQyWnljY1BoNXpIWTRkRkNnS0dqTVRGMUpPbG9SblJrZWRPRkkxX3d3QWd4NGFkNG8zTXZUMHlRaHJZRnJCN0FYUGlON0psRFpBMGZLMDdLaEUtQWdueUk1aGVrQ1gwZ0NHSWdPc3BGUUY0Vjk4MHFVWEFj?oc=5",
+     "published": "2027-01-01T11:29:18Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "c70046c211",
+   "region": "GB",
+   "headline": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:24:00Z",
+   "last_seen": "2027-01-01T11:24:00Z",
+   "sources": [
+    "The Guardian"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 1,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+     "source": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSERUd3BLcF9lNUNxbko3SHdVcFJ1WWpZWjFkUFlCWmtaNlN1Ti0wMlFBSzRtODZfenhZb3lyVWVKYmxyUUJyUUZCRG8taVZ5M2ZrWm1rWDQxTnQtNmV5amRlcFFYd2xQZ2RHd3dIMGZ6V3NJZk5uWjVObHZ0RWJPT2R6Z3NtRUR6OUFQMUNzdzE5WFRGUmtV?oc=5",
+     "published": "2027-01-01T11:24:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "869cd8290d",
+   "region": "GB",
+   "headline": "Could 2027 Be the Year Investors Return to Bonds as US and UK Government Debt Offers Yields Near 5%?",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:23:05Z",
+   "last_seen": "2027-01-01T11:23:05Z",
+   "sources": [
+    "International Business Times UK"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Could 2027 Be the Year Investors Return to Bonds as US and UK Government Debt Offers Yields Near 5%?",
+     "source": "International Business Times UK",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDM5RDRlcE9FcENkelp1T3JIOEM4VFJtODhtY3FuMFp5NmRqeVdZY253QkhraUN6LVJpZlVCSjE3dlN1eGUtclpLWHpZTnRMR3RuWVJ5OXdScTVkckEtN3ZibWNGcmR0R2d4MTA4OW80SnNIYnJiSjUxeHNXcEQ4QlBBMUE?oc=5",
+     "published": "2027-01-01T11:23:05Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "35947ae6fd",
+   "region": "GB",
+   "headline": "'See You in Court, Your Majesty!' Newsom Taunts Trump as DOJ Launches Legal War Over 'No Kings' Law",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:20:35Z",
+   "last_seen": "2027-01-01T11:20:35Z",
+   "sources": [
+    "International Business Times UK"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "'See You in Court, Your Majesty!' Newsom Taunts Trump as DOJ Launches Legal War Over 'No Kings' Law",
+     "source": "International Business Times UK",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkp1X2tEQy1BbnVKZHByZnBycGRmWmJwbDgtVFdGa2tNMXVaUU1OSlJtZWgzMVdYTzUwOERELVV3aUU4LWRkMW9qSklMd1VDdzA1R3hwWFN3Vnk2c3lEV2FaOTJVYnZJOURhTVZmTDVZN2hJbUdyZFEwZ0lsU0RTZ21kWE51SGFXaEowbWt0M0JPVms?oc=5",
+     "published": "2027-01-01T11:20:35Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "3bc77ed3af",
+   "region": "GB",
+   "headline": "Warwickshire Fatal Crash: Teenager Dies and Five Arrested",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:13:00Z",
+   "last_seen": "2027-01-01T11:13:00Z",
+   "sources": [
+    "UKNIP"
+   ],
+   "safety": {
+    "level": "high",
+    "verified": false,
+    "flags": [
+     {
+      "key": "minor",
+      "label": "Involves a minor"
+     },
+     {
+      "key": "police_case",
+      "label": "Police case / probe"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Don't show or identify children involved in crime or abuse stories (Juvenile Justice Act).",
+     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Warwickshire Fatal Crash: Teenager Dies and Five Arrested",
+     "source": "UKNIP",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTE2a0FrVlJRdTlaYXo1WTk1SjFqRnZsWDdJNjlOTkZtcFA5N2t6NjVDZzdvZVY5QzJSSkdsb3Z1SWRLN043cTI4bG1UdWRtNTBKWkxPMjREV3hzMG9rS0lkWDBNMGRwZzJmd2xIWFgyQnllTXNsV2p5VjVZWkZwejFPcWtXeEJ2R2J6YlpNblprZHJEWThDZg?oc=5",
+     "published": "2027-01-01T11:13:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "7a38ace2dc",
+   "region": "GB",
+   "headline": "Environmental permit ruling: who controls chicken manure once it leaves the farm?",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:09:19Z",
+   "last_seen": "2027-01-01T11:09:19Z",
+   "sources": [
+    "Solicitor News"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Environmental permit ruling: who controls chicken manure once it leaves the farm?",
+     "source": "Solicitor News",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2w1Z3AwMnpiVFF6bUVqVzRjNndMbFJUbUswbzdLQTRLcjRJai02Q1FuQW5HY3JNOWZCYk9iNFZzeXVJRmFvSUZlRnpnMEhfblRhdzVVRzFiVWRzaHQ4OUxlS1R4T0xvXzZtSFlpS052aWhxU2k4dnpERlJ1OTZoc3ZNWQ?oc=5",
+     "published": "2027-01-01T11:09:19Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "2c47f62b42",
+   "region": "GB",
+   "headline": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:07:00Z",
+   "last_seen": "2027-01-01T11:07:00Z",
+   "sources": [
+    "The Guardian"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 1,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+     "source": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnlBcDJBb0NwNEZBazNSNkZjMEZsQWxhT2pDcjRaWVNzRHd3aVFXS0szdXFWUXJiNWRHdW1iZEhWWXg1dUo0LUd4d0pfX2ktaUlOSzZLUDNfZmZhS1NLVXlsRmktWUVVRFA3REVPQzJUaDZHWmZXQjJCMDNnT3hya2tfeTMtS1pzSktBcTBoeUV1U19oMmhQWnZ6VmhrRnBqSFdhOUhTOFV4czRVMDQxOENPaXVkZU9ZSnExNkFSM0M2WVE?oc=5",
+     "published": "2027-01-01T11:07:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "e6b3760bfd",
+   "region": "GB",
+   "headline": "UK Carbon Tax Could Lift Margins for Domestic Aluminum Recyclers",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T11:02:26Z",
+   "last_seen": "2027-01-01T11:02:26Z",
+   "sources": [
+    "Crux Investor"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "UK Carbon Tax Could Lift Margins for Domestic Aluminum Recyclers",
+     "source": "Crux Investor",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMDFONWhDdVNTMTdrYU1rc0VycU44RE9yY2N3RWtVQlBtZWhia1BBRTlvUHVPdUYxY1BsazdyazFlT1pzMnIyZkx4b3hzVlhkbzhYOXpLR080NGJiemRhZlN5UmZlZjhpZklFV3ZucW9LZk9HX0o5RkZZblZaZGE4M2RVdGRWeXJTZVEtdzRPd09ueXM1anh2WU5DYkE5TFVi?oc=5",
+     "published": "2027-01-01T11:02:26Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "9d033593ec",
+   "region": "GB",
+   "headline": "Energy bills rise for millions as price cap jumps by 26%",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T10:43:50Z",
+   "last_seen": "2027-01-01T10:43:50Z",
+   "sources": [
+    "BBC"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 1,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Q2I3N2k5eWtlb2thYXM5M3dncnVCVHk2MGhQVDR2S25DT2hLN3RZNnJZejZFZU85dkhtWUJ2U05WYjBmNTVXNG1UZDZPMWJMSHRxNV9BelF0a0k?oc=5",
+     "published": "2027-01-01T10:43:50Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "233824892e",
+   "region": "GB",
+   "headline": "Elizabeth Holmes trial verdict live – What next for Ex-Theranos CEO found GUILTY of duping investors in fraud case",
+   "category": "scam",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T10:40:44Z",
+   "last_seen": "2027-01-01T10:40:44Z",
+   "sources": [
+    "The Sun"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "A court has convicted someone here: you can say so, but name the court and date."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": true
+   },
+   "items": [
+    {
+     "title": "Elizabeth Holmes trial verdict live – What next for Ex-Theranos CEO found GUILTY of duping investors in fraud case",
+     "source": "The Sun",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdFRuN0w2UGxLWHQ0Q1VtOW9HY2JjZEtyRW1tV1V0eHRSSk12Z2ZtWjYtc0RGN0E2UTZraVFLTDZQY3FGb09QMjdPNTRkd1c3MVZEVHkwampoQ0RabHpKcS13T3RRVkU3Q0dlcWpESmE3S01za3NWN3lPNDdyUUZ5Szg0VmJZalJwX0ppSWl5U08zT3Iyd21aeEM0TkxXOEN6XzRsdGVtbmI?oc=5",
+     "published": "2027-01-01T10:40:44Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "b8935df400",
+   "region": "GB",
+   "headline": "SRA takes Carter-Ruck privilege fight to Supreme Court",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T10:39:12Z",
+   "last_seen": "2027-01-01T10:39:12Z",
+   "sources": [
+    "The Law Society Gazette"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "SRA takes Carter-Ruck privilege fight to Supreme Court",
+     "source": "The Law Society Gazette",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGtjSklTZDVwa1VXaG5hYW5sVUFYX1BhQ0kzcjQ2U2pyOW0tSmtYazVfeXZLYlB2VmRwS3VJTWwzUlJTNWoxNnhkLWViaDhwXzFTM0FnbGJIbGRhVU41eVFFbkg5Tml0OHRsNUVmTC0xdzNGekotZ1NHMldzSXpsWU1jZTJMcUJOOFZnMmFjc0hYTWFMdEJSRmV3?oc=5",
+     "published": "2027-01-01T10:39:12Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "3a6f1a300a",
+   "region": "GB",
+   "headline": "DWP State Pensioners warned £1 Winter Fuel Payment mistake can cost them £300",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T10:32:00Z",
+   "last_seen": "2027-01-01T10:32:00Z",
+   "sources": [
+    "The Mirror"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "DWP State Pensioners warned £1 Winter Fuel Payment mistake can cost them £300",
+     "source": "The Mirror",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0azdtZDdmZFZTWVZmR1pMMXR1alFfZFZXRFF4YmFBVFZMMUU5Z2xUcVh3UmljTkIydVpXLTBNdWpQUmdraTYwQ0dyOTBnSjc1QUNBWlBzRWc5SGQxVEZIaWlienh0b3NJbXhUSEVqZDBGNXRtYVdFMdIBfkFVX3lxTE40TGhoZ2VkX2hkVlphRTlpTE1ITmR1MnVUWHNoUFo3YUVtTGt3cXBZQ0sybnZFM0MzQUp6T0FLOWxZYm1jMGFib0Q4Q19FanB5c0Q5Q2hVaXBtWWMyZDRNbWFRdTZVaWFHS3I3b2l1eVBzWlE2YUxRczhUNnZGZw?oc=5",
+     "published": "2027-01-01T10:32:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "8ab0291d87",
+   "region": "GB",
+   "headline": "Savers with £20,000 warned over 'confusing' tax change in 2027",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T10:30:00Z",
+   "last_seen": "2027-01-01T10:30:00Z",
+   "sources": [
+    "Chronicle Live"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Savers with £20,000 warned over 'confusing' tax change in 2027",
+     "source": "Chronicle Live",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHJNRW9LZmtJWjRBYW9SWU1FbFlnYy1sWktsNjM0WVowWl9vQ3YzNjM2emlrUzNnVVMxN1NuZTNiTkRZS3lIUkFwT3dTU0stN0VMV1pmTm1IZG4tcm82LW5MeWswRjgwRmtIWV9JS3BOMDFSN2F3QjZlMUVMUkxvT0l6aGhKamR5aUJEMXJsRVVWaXMycXhNTEJVb9IBoAFBVV95cUxQUVVyUjU2QXhZNGplaGFIVGdLZUxxTEZqTVhGck5EdFZ1OTgyMGlIa3ZXcVpsMWx4R25paklyNXhIbEdfMWFjZ0ZCRjJZWkg0LTV1Umtkd3lQcU5aSVBoaEpxSnNWMW15Y05ISHYzWWlWdFkwYVNBNmhkSHpwU1hjQ3JDUUI4bDhLcWpFdHJsYkJ3VVh0N3FnU0dsc2F4Nk5r?oc=5",
+     "published": "2027-01-01T10:30:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "9de8377b17",
+   "region": "GB",
+   "headline": "Half a million pensioner households could pay hundreds more in tax from April",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T10:08:44Z",
+   "last_seen": "2027-01-01T10:08:44Z",
+   "sources": [
     "AOL.co.uk"
    ],
    "safety": {
@@ -3697,24 +3488,587 @@
     "verified": false,
     "flags": [],
     "tips": [
-     "No established outlet has confirmed this yet. Verify before covering."
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
     ],
-    "sources": 2,
+    "sources": 1,
     "established": 0,
     "convicted": false
    },
    "items": [
     {
-     "title": "Labour torn apart on live TV as devastated Brit forced to close business after 40 years",
-     "source": "Daily Express",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVFHVllHeTNXWlN4di02U2VUdWhIY2o1M0RlQUhHdmFiNnFNLS1TYm9MVUJpN3Vjbm01aGpHWEt0SDh6WE01d2JBM3IyMFdQdHVrRGhpTnVocDl4S0NPVFNBei1FSHRkV2pYS25YdGJDbFFjSElGR2QzWjhwZFBFWUgtVmhJS1RId2VUQXZrNGtSNnhUeHRyZdIBngFBVV95cUxPZE1aQng0Qm9PNzNUZmFJN2FrcTFZU0pTZGI4NXNtak1fZVhGUmFIZllHWE9QTFc2S01POFhtTWJSV0tiN25yazZsTDBXRGs2VXhNNEh2YTBLX1RDdE85X1BXNkN2SmxJREU3cnNvSTU0X2JiNkFGTGlCSTBHT0owdTNqcFg4T1VieGRzOEUwY1VPT0tKcEVLVEpRVjM2UQ?oc=5",
-     "published": "2026-12-31T07:55:00Z"
-    },
-    {
-     "title": "Labour torn apart on live TV as devastated Brit forced to close business after 40 years",
+     "title": "Half a million pensioner households could pay hundreds more in tax from April",
      "source": "AOL.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CdFJGcUdWNzdXU2htdEVLSzdJRmtvaHBURFJjWWMxOXh4OGJOWmRqbVZ1clVRaWV0YjcxNnI2ZEVoSExlVnVPcURFNklQa3JNdDNjZlBpcFNjYjQ2R2xTLW44X3A3NVJucXNkU2RlN2FKU0dvNnEwd3RRUQ?oc=5",
-     "published": "2026-12-31T08:11:00Z"
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbHl0dUtRRWxsZ01xSWM5bHBKLVlvN2ljdGZJaFJZdzZ1eUhQaFRxMjFGdXdqcG5uNEZoaU5aMTNYLXlVeDJ6XzhRZHFZU3ZEZUZhdHdaWDZiV3dLRGRWd2hGRjBzSEV0eExRWW45Vnc2Y0x0QWlfTHhnUUdLMXFSYlJnQ2owUHNhS2FrTDVR?oc=5",
+     "published": "2027-01-01T10:08:44Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "c86382270e",
+   "region": "GB",
+   "headline": "Major British high street bank is moving over 2million customers to rival TODAY",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T10:00:00Z",
+   "last_seen": "2027-01-01T10:00:00Z",
+   "sources": [
+    "The Sun"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Major British high street bank is moving over 2million customers to rival TODAY",
+     "source": "The Sun",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWk5jWWJ2WUVxaElsOVZCdllrM08zdF9JSDhaMmhtVG9RbzJnRnNidWp3MTU3YUlmVURFVndSRFRlQlNiWFc4T3lqMnVXNlJjSHRlQmdHSWx1VC1MOTdDMXB4MzdVRTdUbnRLYktLZ0JOSUEzeExmN01qWVh6QjdBdA?oc=5",
+     "published": "2027-01-01T10:00:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "040e0cb9b7",
+   "region": "GB",
+   "headline": "HMRC confirms 26 key tax dates and changes for 2027 - full list",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:56:00Z",
+   "last_seen": "2027-01-01T09:56:00Z",
+   "sources": [
+    "Birmingham Live"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "HMRC confirms 26 key tax dates and changes for 2027 - full list",
+     "source": "Birmingham Live",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdE10aFV2X1U4OWVqWWNBczkzaDVEWURqNm9Sc3FLN2pKUDJXbjlSTGUwNURwNWhSMzhqTzk2NnFvcXlCcWt5cXdGeXU1WThOSHhzb29qazFhb2JnLVI3MmdTUDBHX3g5MXExdWVDTGVNUkNPdDBtQ0ExeXlqVmZReTVtdmVtbHNITWxaV0xXb9IBlAFBVV95cUxNTFV6OTlZaS1sd0ZEY2ZsdHo3T19qYl9wSVRGVzl1dVlPWklPU1k5WkVQZkdzVXpIbENLUjJycktrTkNDSUhELXBNbnp4VVV3T08yOVN6UnZIWlBRNDRaWjdHUDRGV0tPUGNRUmkxQ0czOU92TTI2OElXZDlIWkZHRHlsR3JlYXFVdUcxemJnR2w3MklN?oc=5",
+     "published": "2027-01-01T09:56:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "ac5bd0ac45",
+   "region": "GB",
+   "headline": "Labour approves ‘historic’ 18% pay deal for GWR train drivers",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:54:08Z",
+   "last_seen": "2027-01-01T09:54:08Z",
+   "sources": [
+    "The Times"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Labour approves ‘historic’ 18% pay deal for GWR train drivers",
+     "source": "The Times",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX09SMjF2aU5ZY2hGMk5Ra3JkdG9LYzlmS25VbGZIWjZtQ2RPTEhwdGJhOGxSQUtoMUZLOTMtdHJXaEpncExfLUZRb3N6ejFvWGt6X2x1YVQ3RzJ5ODJCcWRqdkE2S1M5a1J6dlp4dHdSZVBkSUktVy1fMzRockxBb3ZTMmtzS0hCY3NWOFg5X3VVN1U?oc=5",
+     "published": "2027-01-01T09:54:08Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "95d5d1dcc6",
+   "region": "GB",
+   "headline": "Global Conflicts and Elections Shape the World in 2027",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:48:03Z",
+   "last_seen": "2027-01-01T09:48:03Z",
+   "sources": [
+    "cwibc.co.id"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [
+     {
+      "key": "election",
+      "label": "Election"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Don't spread unverified claims about voting or results. Check Election Commission updates."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Global Conflicts and Elections Shape the World in 2027",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3ZlVUWHJuYjlncWtJUXJEU1lfYnlWbU1EREJYcE1WWnBINjZHSklwLS1VNGdJS1pSdmJkRlVoQXNBM3R1RXJhRzNyZmstV0JScjBCZGNnUTNTRVdJck85WmtIR0E?oc=5",
+     "published": "2027-01-01T09:48:03Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "a2e3826f86",
+   "region": "GB",
+   "headline": "Labour council tells people to stay warm by eating curry as Storm Eric's snow and -10C chill could hit UK",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:40:09Z",
+   "last_seen": "2027-01-01T09:40:09Z",
+   "sources": [
+    "GB News"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Labour council tells people to stay warm by eating curry as Storm Eric's snow and -10C chill could hit UK",
+     "source": "GB News",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXpQSmFQdFM2Q0g2ZG1QajVfVlBxT2E4SnVKNk8zYV82TDc3VFNYVnY4LW1BZUtrMDhvRGlaUmFUb2xwQzE2ZlhFVHJDd2ItQmFwOXJGdXNfemVBd1U0XzhubXNrV0ZnLUtkU1pBNnlTa3FfREpmMmxEblZpYWVRcGFyYnc?oc=5",
+     "published": "2027-01-01T09:40:09Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "693a72847e",
+   "region": "GB",
+   "headline": "Desjardins economist sees no 2027 rate hikes as Canadian mortgage costs rise",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:32:59Z",
+   "last_seen": "2027-01-01T09:32:59Z",
+   "sources": [
+    "JournalArta"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Desjardins economist sees no 2027 rate hikes as Canadian mortgage costs rise",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTR1R3J1bmF3UktnRVMyTmdHc1MtbzZwN1VHSnpkQWxUODA0OUcwVW1nWjlCWW8xLVVWNTd1VGZSTUhTZUs5QkFOSFNaQnV3UnVsc1RQMFEtWlBLdFVSYWIycjlCRFdiazZPZTIyb3RNX3Bid0JwWHNkaHFVT2VtcVZtaF9YQWRVekJ4dElvSFBraG1zNU0xZ25zSXF3MDA3TmZjc0FDdWRJTnluVmVrMEtfOEpYdw?oc=5",
+     "published": "2027-01-01T09:32:59Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "f7876a81c6",
+   "region": "GB",
+   "headline": "Preparatory Hearing Ruling Quashed: What Went Wrong?",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:29:11Z",
+   "last_seen": "2027-01-01T09:29:11Z",
+   "sources": [
+    "Solicitor News"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Preparatory Hearing Ruling Quashed: What Went Wrong?",
+     "source": "Solicitor News",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMZ2FmOEhMY0twcU5QV0ZkWnRNbEMxTWVsR3lKSE8yaV9GemdtbTU0UlpsWW0xUWozNGVyc2VCYW5taTlHY1A0WFIxelhZNGRQak5xNUNhcE5ObW1pSENyR3VHcWNFeENuVnc4MkU3bFRxUEVZZkRjUHNRWHo?oc=5",
+     "published": "2027-01-01T09:29:11Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "5e4285eb41",
+   "region": "GB",
+   "headline": "Lloyds shares: could a Bank of England interest rate rise send the share price soaring in 2027?",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:27:00Z",
+   "last_seen": "2027-01-01T09:27:00Z",
+   "sources": [
+    "Yahoo Finance UK"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [
+     {
+      "key": "market",
+      "label": "Money / markets"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Add 'not financial advice'. Don't tell viewers to buy or sell."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Lloyds shares: could a Bank of England interest rate rise send the share price soaring in 2027?",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNm5SejNrZFMzQUpZbXlrRmd0UDRzTFoteVZJOFRoOTF4TjJ3dXlpR0dWa253bEVSREltZHBkMTZ0bGVBZWtNb3dRanJYSHJYeG1xRUxCcTlJZVNDLTBKSlJsMW1MRUxTVUdTSlZqemJfcDdrQUZXZnVKcEE3REtTMFRlOWkySl83?oc=5",
+     "published": "2027-01-01T09:27:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "e7b0b29b36",
+   "region": "GB",
+   "headline": "The number of migrants who arrived in the UK in 2026 after crossing the English Channel was the lowest annual total for six years, Home Office data has confirmed.\n\nThere were 25,636 arrivals over the past 12 months, down 38% from 41,472 in 2025.\n\nThe drop in the annual figure was expected, as for much of 2026 crossings had been tracking below levels seen in recent years.\n\nNo migrants have made the journey over the Channel since December 8.\n\nThe total for 2026, which was confirmed on Friday, is the lowest for a calendar year since 2020, when the figure stood at 8,466.\n\nIt is also well below the record 45,774 migrants who arrived in 2022.\n\nPrime Minister Andy Burnham told the Press Association this week that the fall in crossings is due to “the hard work of this Government, our Border Security Command and better partnerships with our international partners”.\n\nHe added: “No-one should be getting on a small boat to cross the Channel illegally.\n\n“Now, we need to make the small boats busines",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:09:30Z",
+   "last_seen": "2027-01-01T09:09:30Z",
+   "sources": [
+    "Facebook"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "The number of migrants who arrived in the UK in 2026 after crossing the English Channel was the lowest annual total for six years, Home Office data has confirmed.\n\nThere were 25,636 arrivals over the past 12 months, down 38% from 41,472 in 2025.\n\nThe drop in the annual figure was expected, as for much of 2026 crossings had been tracking below levels seen in recent years.\n\nNo migrants have made the journey over the Channel since December 8.\n\nThe total for 2026, which was confirmed on Friday, is the lowest for a calendar year since 2020, when the figure stood at 8,466.\n\nIt is also well below the record 45,774 migrants who arrived in 2022.\n\nPrime Minister Andy Burnham told the Press Association this week that the fall in crossings is due to “the hard work of this Government, our Border Security Command and better partnerships with our international partners”.\n\nHe added: “No-one should be getting on a small boat to cross the Channel illegally.\n\n“Now, we need to make the small boats busines",
+     "source": "Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORngtSTlDUHNNZnRydml5Vl9MVDRFVGpKVjAxR3lzUHZUMWhXWnpVbDEzUF9fbG5US01jbFM4MW9wcEJzU2Rtc3E2Q3pVbXF2Tzk1azBxeE12eHJDeFp4TTloa3lDTWItSWVtb3lIZDl3OEVIUWJ2ZGl0aEVybnphRkZiQUswSWgzMEJDcFZFZ3FrR1QtU3QyZjdibWpWcURISlU3V19sNXpPOE9uUGlVZTROdUdEbFg1ZXYwRzJINjVqMXdvY3JYdkM4ZGVDb1NTa1hpQ0pPRUxQZmZGM29XN21LSFJvQ2c?oc=5",
+     "published": "2027-01-01T09:09:30Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "2d5d91158e",
+   "region": "GB",
+   "headline": "Andy Burnham confirms 4 tax changes for pensions, savings, landlords in 2027",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T09:01:00Z",
+   "last_seen": "2027-01-01T09:01:00Z",
+   "sources": [
+    "Birmingham Live"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Andy Burnham confirms 4 tax changes for pensions, savings, landlords in 2027",
+     "source": "Birmingham Live",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTJ6TzQwei12TXN3ZHFWWTgzdnZQd05xNlFaeTNzS2FkN05fZWRHYzlxSlV2MUNBY19CM2Z5MjZPMGpOamhOT1JVY0ttMkVnUUlkdHRGS2FWOXo4YVdwdnJDWTVPcExXWnFTTUY4VFpvajZGUWJaRlBsUDFtTkpJUW1jTHQzRWhYWFhIZnVHMnpvMXPSAZgBQVVfeXFMUEtYazg2U1dOcU9ocXdzdTh3ZzhLdXd5bG5EQ3N4Z24zWVQ5dzJaUHgweFZlR3hnakNrX3oyRlRFb2RjVHVtSWNibGZaWE1BQlQ0SHBhalZfaGhfbUV5NjVVaUp1cFM1b1NSYzFieXIwbENvb1l4SWoxajhFMU9rZVA0M2dxOW5GUlEtYkRJOHlLM2VqWjZIMzU?oc=5",
+     "published": "2027-01-01T09:01:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "abd33df2de",
+   "region": "GB",
+   "headline": "China court declares main Evergrande property unit bankrupt",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T08:51:49Z",
+   "last_seen": "2027-01-01T08:51:49Z",
+   "sources": [
+    "Yahoo Finance UK"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "China court declares main Evergrande property unit bankrupt",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDc4eTBKYzF5eld3YktaMVRNQXZuREN4clFPOGhSd3JsYUVsTml0dmVXa0U5bkU0NHVTTHg3b2N4OHFQWXRKQTgtTEo5ZW9ZYUNhTTVkRUFGQVVaNWRYZnFianZBWDhYTkNpdHZ5U2xYbUV3ckpZMmYyRFdvbTQxX3FSVWg4SkVUR3lackFB?oc=5",
+     "published": "2027-01-01T08:51:49Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "59a77e792e",
+   "region": "GB",
+   "headline": "High Court stops IEBC from signing Sh14.3bn 2027 election technology tender",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T08:46:50Z",
+   "last_seen": "2027-01-01T08:46:50Z",
+   "sources": [
+    "London School of Business and Research (LSBR)"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     },
+     {
+      "key": "election",
+      "label": "Election"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly.",
+     "Don't spread unverified claims about voting or results. Check Election Commission updates."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "High Court stops IEBC from signing Sh14.3bn 2027 election technology tender",
+     "source": "London School of Business and Research (LSBR)",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVc0S1JYOG42bXZhMGZYLWYwa0ZPVmEtVEJ1YWM1MW5xbGhnYTZwWWNvajNxN2NORDR0VEx4R2ZRSy1kckppcU9iekdWQXVDUXZvYWFoTE1rQ01wZ0FUSFM0RlhqM1hEV2JnWmhjckpPNWo1SXAtUzNQbktFdTB1dUFYNmRfa0hrUFpBQk1PVGdaYjVVd0JIeHBnb1AwSXlxalE?oc=5",
+     "published": "2027-01-01T08:46:50Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "7504d78f3a",
+   "region": "GB",
+   "headline": "Missing mom's boss ‘probed over a $43M fraud’ as sleuths seek LinkedIn clues",
+   "category": "scam",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T08:33:34Z",
+   "last_seen": "2027-01-01T08:33:34Z",
+   "sources": [
+    "The Sun"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Missing mom's boss ‘probed over a $43M fraud’ as sleuths seek LinkedIn clues",
+     "source": "The Sun",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ0l2czJPRzQ0U3lqZXRLWldyN0VTNXVYUktVaFBXcGtkZjlJZ0RRd1d4LVB1cW1jaVNNT2VxSllLRHBRQnV6clVGSF9xVzFfMlUxTGdjY2NpY3VwaHpua0hoSE9uYlRyYThqUjNxSHBPR3NhS3ltM3NleW9LTU5senhTeERIbnRPMm5OenVrTWRfemJacnNCdHIyRG5FR3FsZWkwT1B3?oc=5",
+     "published": "2027-01-01T08:33:34Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "3b92e9cdfd",
+   "region": "GB",
+   "headline": "Getty v. Stability AI: UK Court on AI Model weights and copyright| SCC Times",
+   "category": "court",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T08:30:12Z",
+   "last_seen": "2027-01-01T08:30:12Z",
+   "sources": [
+    "SCC Online"
+   ],
+   "safety": {
+    "level": "careful",
+    "verified": false,
+    "flags": [
+     {
+      "key": "court",
+      "label": "Matter in court"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Getty v. Stability AI: UK Court on AI Model weights and copyright| SCC Times",
+     "source": "SCC Online",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmFPZElIWnBDVUdtelZ2TWl4ZEFGYmg0cVltQktIWm1jZlljWGVtdXlwZUtsVXBQdFkwR2JUdUxFVHVPTFBCOFdWeTd4Qm9LRW5IZUxUY05CQUZhM1JCV0RNRUtuTG9MeU8yS25ERlM5OTZyX2F2TmFuNFFqcnpla1RnWWNkYkJpUFpSay1hakZqRC1YampFNVdqVUFQbFh1RWhQLQ?oc=5",
+     "published": "2027-01-01T08:30:12Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "b497fd0ca0",
+   "region": "GB",
+   "headline": "DWP update on 'expanded' fraud checks for Universal Credit with new restrictions",
+   "category": "scam",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T08:26:00Z",
+   "last_seen": "2027-01-01T08:26:00Z",
+   "sources": [
+    "The Mirror"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "DWP update on 'expanded' fraud checks for Universal Credit with new restrictions",
+     "source": "The Mirror",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50ekQzN2pjdzBMS2lKaVo0Wmt3MkY5YmMzdEducEhYMHAwUDdjbThLYmNzWDFjSEhnR3o2UmdZeTNfamt6R0lfSkh4SFN0TVNrbFNZbFNIdHdaem5od3E0X2ViLThlZ3Zoc0dBUC1PaGNSWExLekt3Uk5SQWbSAYIBQVVfeXFMT2JzVmpVanczQ0Y1aFpwZWRtWjdoMlJIdzF4YU50clduTjBROUcxaDFOQjY2V01vNjJ5TnhnN2hvcE1qc0lZbUNrRXlJWXlsNmRic29oTXZVdUpScjlwWlhicEVGLU0tWmhXTC1hT0pIcXRHN2p0UDN5RW5OY2F0VHEzQQ?oc=5",
+     "published": "2027-01-01T08:26:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "709c9c386b",
+   "region": "GB",
+   "headline": "The Prime Minister is wasting no time bringing in new changes for the UK this year",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T08:17:35Z",
+   "last_seen": "2027-01-01T08:17:35Z",
+   "sources": [
+    "Facebook"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "The Prime Minister is wasting no time bringing in new changes for the UK this year",
+     "source": "Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM3JiaEFZaU9UWVNfdU0tYW53YndyTUp5Y3Z2VXNHblNpZ2RWMWhCUGJRV1ZnU090LXlMa2YwUTVCajFPZDNDdTcybGhrSEMwTmN1bEJmeFc5SElrbThFTTg1TkhvZzVReVRnQzdNWHFNeFlpdF9oSm15RFNBb3k2OVhlZVN2b2o1TDlOZmRkVmFoTTJITUl5emc2VkR6aHY0ME92YkRXbnFoU2RzR1FaY0l2NWYwVTJjczQxdHV1OTd3ZTdnNVd6Wkt0X3JuQzA3b29ucDBkOGhlYjJ4SzJ3OERoRHYtUWc?oc=5",
+     "published": "2027-01-01T08:17:35Z"
     }
    ],
    "ai": null
@@ -3748,6 +4102,45 @@
      "source": "JournalArta",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGs0NnRTaWdQTnBHMUd6TG10blYtN05BX0dnbkExUDhzVmVHR1ZGZ0JVU2JYUWtYdnZyQzNBejJQNlFnaHR2OHprVjQ3OENaSGFEVlVCakhfb3pvUUxWbGlxWEdFT1Y1SHZYd3ZTaWVySkJLZUUxYUw0dHp5dFV4WENjQTFic3BscTBNY2ROck5xTUlOM1dJZ0V6SWVlcFE?oc=5",
      "published": "2027-01-01T08:03:22Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "1c38b089ce",
+   "region": "GB",
+   "headline": "7 key Norfolk council issues for 2027, including elections and crunch decisions",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T08:02:00Z",
+   "last_seen": "2027-01-01T08:02:00Z",
+   "sources": [
+    "North Norfolk News"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [
+     {
+      "key": "election",
+      "label": "Election"
+     }
+    ],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
+     "Don't spread unverified claims about voting or results. Check Election Commission updates."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "7 key Norfolk council issues for 2027, including elections and crunch decisions",
+     "source": "North Norfolk News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWE9pa2NWaHEzUllLSVFRSldRcTh2SjRRaGp5RXRuTGxIRndxejlUVl9uODB0YlBQeHE5TlhhZE15eUtmZDJUX3NzNGdhODF6U2RlbS16dkl2YV95dlcxRmZJc01udngzam9TMlZSUFU4cGhuV2tjS3cwX1E3Wno5VXNWVnhURGc4bmZrWmVZM0pjcFU?oc=5",
+     "published": "2027-01-01T08:02:00Z"
     }
    ],
    "ai": null
@@ -3919,6 +4312,39 @@
      "source": "GhanaWeb",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnl0MktVZmJ3djdMOFFMNURzM203dTFDQXBhZlpEdDQ5QmM2TzlsYmtNbTJCS0tybFhhUFNoOFJoVV9ZTllVdkpsWEltRU5uYkx6UGlKZFZrNVF3NG43Umg3LWx5YzV4VnRpZmUwNGtzdnJkcVRXckdYWUVWS2x5SDh2Sl9Bb0dTbFBUVHFGZGZxeFpFcnBQTWJXS0dNbjgzMUdMSk1Oc2lhZVd1SnFrZ0lGN2xHSnhUal9iVHd0Yk15eWRadkkw?oc=5",
      "published": "2027-01-01T07:30:35Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "e5b655bbe9",
+   "region": "GB",
+   "headline": "Five new qualifying health conditions for NHS Mounjaro in 2027 – see the criteria",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T07:30:00Z",
+   "last_seen": "2027-01-01T07:30:00Z",
+   "sources": [
+    "Yorkshire Live"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Five new qualifying health conditions for NHS Mounjaro in 2027 – see the criteria",
+     "source": "Yorkshire Live",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnBqY0RCemRUMi1UbDQ3TnVtYUxLVUtMSkdYVVFwd2ZmLTliNU94Nml4U29GSEJnTlAxYWZGZlZQcXFSWnlRQ3BzemUtTV9QbnRxWTNEcmJoSHhJMHlwWUxJM3h3STFpbmZydTFzbS1ta0s2THd5U2Fmb3BGVEpuX2E1ZHRIdDRtWGpiU0RzTDRRckQ2TF9scHlRM0TSAaIBQVVfeXFMT29GTUt4dFVRNEh3SVBFcjM0R19lU3NaeHJIUW5QdUFLTUlzVEVUc2t3UDNzTGc0OWRSXzVRTzVLOEpTaHY1NEsySXpVcmo4bmV3bXNTY21ZLTJ3V0dGY3l3RnlMUWtSc0NTSEpPUHIzWGZZOHdUbFJBWHR3WGt4bFdsdEJjUnZZeTFqeXpnMDlMa1ZCSEhjallJdDl0QWZMNDV3?oc=5",
+     "published": "2027-01-01T07:30:00Z"
     }
    ],
    "ai": null
@@ -5013,11 +5439,84 @@
    "ai": null
   },
   {
+   "id": "a3698328b9",
+   "region": "GB",
+   "headline": "Experts warn against giving AI access to bank accounts",
+   "category": "paisa",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2027-01-01T05:28:51Z",
+   "last_seen": "2027-01-01T05:28:51Z",
+   "sources": [
+    "IOL"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
+    ],
+    "sources": 1,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Experts warn against giving AI access to bank accounts",
+     "source": "IOL",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2FKTkNTb01RaHJERUg1Z3pLLXpBQXlQRlBUTzB5ZnZJMzhsQnR2SDlUZXRxM2JHNnNOal9YVVhLc0dQX3RfbW9uWFlEMndoM0FxZVJNRWdtVWIxejVsVHBSb013aWVfSTJvX0FFbWlsckVsRXoxdjN0bUVvUjQ1M0hsQ21iVTRVQ1JKa2xza2xYUjcxY0ZlQThQTExhbFBTMVBtTFZDTDRxT2JrSkVV?oc=5",
+     "published": "2027-01-01T05:28:51Z"
+    }
+   ],
+   "ai": null
+  },
+  {
+   "id": "47352a8e15",
+   "region": "GB",
+   "headline": "Labour torn apart on live TV as devastated Brit forced to close business after 40 years",
+   "category": "politics",
+   "score": 4,
+   "label": "normal",
+   "first_seen": "2026-12-31T07:55:00Z",
+   "last_seen": "2026-12-31T08:11:00Z",
+   "sources": [
+    "Daily Express",
+    "AOL.co.uk"
+   ],
+   "safety": {
+    "level": "ok",
+    "verified": false,
+    "flags": [],
+    "tips": [
+     "No established outlet has confirmed this yet. Verify before covering."
+    ],
+    "sources": 2,
+    "established": 0,
+    "convicted": false
+   },
+   "items": [
+    {
+     "title": "Labour torn apart on live TV as devastated Brit forced to close business after 40 years",
+     "source": "Daily Express",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVFHVllHeTNXWlN4di02U2VUdWhIY2o1M0RlQUhHdmFiNnFNLS1TYm9MVUJpN3Vjbm01aGpHWEt0SDh6WE01d2JBM3IyMFdQdHVrRGhpTnVocDl4S0NPVFNBei1FSHRkV2pYS25YdGJDbFFjSElGR2QzWjhwZFBFWUgtVmhJS1RId2VUQXZrNGtSNnhUeHRyZdIBngFBVV95cUxPZE1aQng0Qm9PNzNUZmFJN2FrcTFZU0pTZGI4NXNtak1fZVhGUmFIZllHWE9QTFc2S01POFhtTWJSV0tiN25yazZsTDBXRGs2VXhNNEh2YTBLX1RDdE85X1BXNkN2SmxJREU3cnNvSTU0X2JiNkFGTGlCSTBHT0owdTNqcFg4T1VieGRzOEUwY1VPT0tKcEVLVEpRVjM2UQ?oc=5",
+     "published": "2026-12-31T07:55:00Z"
+    },
+    {
+     "title": "Labour torn apart on live TV as devastated Brit forced to close business after 40 years",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CdFJGcUdWNzdXU2htdEVLSzdJRmtvaHBURFJjWWMxOXh4OGJOWmRqbVZ1clVRaWV0YjcxNnI2ZEVoSExlVnVPcURFNklQa3JNdDNjZlBpcFNjYjQ2R2xTLW44X3A3NVJucXNkU2RlN2FKU0dvNnEwd3RRUQ?oc=5",
+     "published": "2026-12-31T08:11:00Z"
+    }
+   ],
+   "ai": null
+  },
+  {
    "id": "b378bfb078",
    "region": "GB",
    "headline": "Lib Dem MP demands action on family court delays",
    "category": "court",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T05:02:02Z",
    "last_seen": "2027-01-01T05:02:02Z",
@@ -5056,7 +5555,7 @@
    "region": "GB",
    "headline": "Switzerland’s surplus bankers: unemployment in sector hits record high",
    "category": "paisa",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T05:00:09Z",
    "last_seen": "2027-01-01T05:00:09Z",
@@ -5089,7 +5588,7 @@
    "region": "GB",
    "headline": "Lancashire court cases to watch in 2027 include murder trials and police corruption",
    "category": "scam",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T05:00:00Z",
    "last_seen": "2027-01-01T05:00:00Z",
@@ -5133,7 +5632,7 @@
    "region": "GB",
    "headline": "Millions in council fraud uncovered across Kent - including tenant living 100 miles away",
    "category": "scam",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T05:00:00Z",
    "last_seen": "2027-01-01T05:00:00Z",
@@ -5166,7 +5665,7 @@
    "region": "GB",
    "headline": "Is Sydney’s new airport worth the schlep? Here’s my verdict",
    "category": "court",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T05:00:00Z",
    "last_seen": "2027-01-01T05:00:00Z",
@@ -5199,7 +5698,7 @@
    "region": "GB",
    "headline": "Redrow Homes | High Court ruling on access conditions",
    "category": "court",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T04:56:50Z",
    "last_seen": "2027-01-01T04:56:50Z",
@@ -5238,7 +5737,7 @@
    "region": "GB",
    "headline": "DWP to 'restrict' Universal Credit payments in 'expanded' anti-fraud checks",
    "category": "scam",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T04:51:00Z",
    "last_seen": "2027-01-01T04:51:00Z",
@@ -5271,7 +5770,7 @@
    "region": "GB",
    "headline": "Supreme Court backs insurers in oil spill case",
    "category": "court",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T04:33:16Z",
    "last_seen": "2027-01-01T04:33:16Z",
@@ -5310,7 +5809,7 @@
    "region": "GB",
    "headline": "BAPIO secures UK government pledge to review NHS experience priority",
    "category": "paisa",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T04:29:38Z",
    "last_seen": "2027-01-01T04:29:38Z",
@@ -5343,7 +5842,7 @@
    "region": "GB",
    "headline": "CNA938 Rewind - Britain PM Keir Starmer Defies Calls to Quit After Mandelson Row",
    "category": "politics",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T04:21:00Z",
    "last_seen": "2027-01-01T04:21:00Z",
@@ -5376,7 +5875,7 @@
    "region": "GB",
    "headline": "Video of Prophet Eric Uche predicting Starmer’s resignation goes viral after his exit",
    "category": "politics",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T02:58:00Z",
    "last_seen": "2027-01-01T02:58:00Z",
@@ -5409,7 +5908,7 @@
    "region": "GB",
    "headline": "BBC News on BBC Parliament: full details and when it's on",
    "category": "politics",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T02:15:09Z",
    "last_seen": "2027-01-01T02:15:09Z",
@@ -5442,7 +5941,7 @@
    "region": "GB",
    "headline": "Tapecrown High Court ruling on barn enforcement",
    "category": "court",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T01:43:04Z",
    "last_seen": "2027-01-01T01:43:04Z",
@@ -5481,7 +5980,7 @@
    "region": "GB",
    "headline": "Homeowners could slash mortgage costs by £8,198 with simple supermarket shopping trick",
    "category": "paisa",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T01:33:22Z",
    "last_seen": "2027-01-01T01:33:22Z",
@@ -5514,7 +6013,7 @@
    "region": "GB",
    "headline": "TUI data breach: what passengers still don't know and the scam risk they face now",
    "category": "scam",
-   "score": 4,
+   "score": 3,
    "label": "normal",
    "first_seen": "2027-01-01T00:50:59Z",
    "last_seen": "2027-01-01T00:50:59Z",
@@ -6752,7 +7251,7 @@
    "region": "GB",
    "headline": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party",
    "category": "politics",
-   "score": 3,
+   "score": 2,
    "label": "normal",
    "first_seen": "2026-12-31T15:10:00Z",
    "last_seen": "2026-12-31T15:10:00Z",
@@ -6776,513 +7275,6 @@
      "source": "The Independent",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2NWOUJTdGpIaUtFazdSSVNLNTBOZndpY3dZMDB1N2lmTEI4ajFSdDdDWjRHdXh5V2dZdWpDanE0ZTFyeUpDSTZfWWQ3WGVMUDkyNjhFRWNEd3NPWnphY1VRakJOSnJYekQ3bGd0cFE3OGJnUFJMVi1kMG5TRW5UNEZqQUNFTk1MU2pYOGF4RUVBczNlTVc1RUxiYWtTQWN6RWtBbDEyMHdObU5kcVNfbFIwd21UTFNE?oc=5",
      "published": "2026-12-31T15:10:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "63dae1400a",
-   "region": "GB",
-   "headline": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T15:06:00Z",
-   "last_seen": "2026-12-31T15:06:00Z",
-   "sources": [
-    "The Guardian"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 1,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-     "source": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFY5ZC1iOUtKbUx3UWt2MkY1WUl0UUtmS0U4bFpIb2RVeWIzZ3JiMHZXTUlYek1YYmZGR3VIdVZtR0s3QjhKcnI0ZlFCS3AxRWtZQnFZbWJJY2xnMFVDdWlvSHJsaURVQkY2WUkyM2J1NmJpYnZiSklLVERqb243Z19ScDRzdHlpSGVSV3QxMUpsQW1lQm9NWWRCNA?oc=5",
-     "published": "2026-12-31T15:06:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "bc49fe1b9b",
-   "region": "GB",
-   "headline": "Man arrested after sexual assault report at Bradford soft play centre",
-   "category": "court",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T15:05:00Z",
-   "last_seen": "2026-12-31T15:05:00Z",
-   "sources": [
-    "Telegraph and Argus"
-   ],
-   "safety": {
-    "level": "high",
-    "verified": false,
-    "flags": [
-     {
-      "key": "sexual_offence",
-      "label": "Sexual offence"
-     },
-     {
-      "key": "police_case",
-      "label": "Police case / probe"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Never name, show or hint at the victim's identity (photo, village, family). It's a crime in India (BNS s.72).",
-     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Man arrested after sexual assault report at Bradford soft play centre",
-     "source": "Telegraph and Argus",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmZlcEpkREhsQWZMRWZIUUN1SUV3eWVFSURNQmZLUl9jdGVOT1ZxdjAzTERoZjVHT1BkWWFzRUMzSmtPNzBWelhaTm9aZzZtUWEwTjJwVFF1Y0FscXdMX201aktsLXIzbmlkYVQtRkVYcERUVFdDejVZclhrQ2FodDcwbWZ0aF80LXBUMmpvV0l5aEFDTGpzYzJmbkRUR3M?oc=5",
-     "published": "2026-12-31T15:05:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "daeda6ab46",
-   "region": "GB",
-   "headline": "Are banks open on New Year’s? Opening times for all the main banks for New Year’s Eve and New Year’s Day",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T14:56:00Z",
-   "last_seen": "2026-12-31T14:56:00Z",
-   "sources": [
-    "The Sun"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Are banks open on New Year’s? Opening times for all the main banks for New Year’s Eve and New Year’s Day",
-     "source": "The Sun",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYa0ZocXRwRHpuOW5nMGcwQUl0YTF6UVFuNW1fQVBPZWJWLUl2NFZKNkFZNmdpSmxBS1haR3o0cWNHXzJwVGlFWmd0NFNRY2ZEREJpMEQ1MDRwYUhvNDkwdGVLR2hkNVdhU2RLTjFLRktoRWlfSkN3WXln?oc=5",
-     "published": "2026-12-31T14:56:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "e9b3f203c6",
-   "region": "GB",
-   "headline": "JPMorgan’s 24.8% EPS Growth Raises the Bar for Bank of America in 2027",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T14:54:00Z",
-   "last_seen": "2026-12-31T14:54:00Z",
-   "sources": [
-    "JournalArta"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "JPMorgan’s 24.8% EPS Growth Raises the Bar for Bank of America in 2027",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTRIOUhvUnhObnpoOE5yYzFZZ2s2TnVJa204VjlsMW1hakROSmY3c2k3d2lhdjRxZGQ2NmJyRjVxYjMybHIwTjJfekl2dW83Wm1xdU40RnYtSmtEczVRdndldkZQZ3pZc0dVQmxtekI5bEZCSVBLVW41V0NLSEZWeUN6WUZ3YmVHZ0ZObDZUcXJFUUhIaUM5c2JzcFFqVXRyNjVOQ05GTzB3TWc?oc=5",
-     "published": "2026-12-31T14:54:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "882b4c94a7",
-   "region": "GB",
-   "headline": "Do I pay tax when selling unwanted Christmas presents on Vinted, Depop and eBay? Full rules explained",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T14:53:00Z",
-   "last_seen": "2026-12-31T14:53:00Z",
-   "sources": [
-    "The Sun"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Do I pay tax when selling unwanted Christmas presents on Vinted, Depop and eBay? Full rules explained",
-     "source": "The Sun",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXpoMEV3VzVXck15U2RXczZRMUJmb2VWb1p1dEpxbmt5VUo5QmFLMEpxRlAzdkdIc1lpSGJTNEFaLUJhY0Ywb2xPOWxHaXA0VUd1SWl3OHF4MUR4cERScXNwTHM3OXhnUFFzdkZUQWVtclpZMXNyR3c2SHRYckVMVF8tYWxiV3FvNElPTVh3?oc=5",
-     "published": "2026-12-31T14:53:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "ca874c030e",
-   "region": "GB",
-   "headline": "Uber driver arrested after allegedly charging 90-year-old woman $26k for $18 journey",
-   "category": "court",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T14:52:43Z",
-   "last_seen": "2026-12-31T14:52:43Z",
-   "sources": [
-    "LADbible"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "allegation",
-      "label": "Allegation, not proven"
-     },
-     {
-      "key": "police_case",
-      "label": "Police case / probe"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Say \"aarop hai\" / \"allegedly\". Never present an accusation as fact, and show the source on screen.",
-     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Uber driver arrested after allegedly charging 90-year-old woman $26k for $18 journey",
-     "source": "LADbible",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQXzg4VTgtYUU0VUF6b0lJVUN2YmtaODVXUVFVUG9WRF81cF9RYnFaNmJtenBBZS1HV2lDbzcyZ3RaRk9uUC0wdGJ6NlJ5WmNQTk9HX3pkTU8wYVpCXy03R2NyZm1jaDlIcUI5aEFadWYtempMaXNzUEFzWllZSEFETjViNEl1UFQ2Sk5hODRZemVxSjVZOHd2Q1pnSHVXYVBzSTV4Z2pLaXVmdGlCX0FObGw0cDg?oc=5",
-     "published": "2026-12-31T14:52:43Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "64958211b9",
-   "region": "GB",
-   "headline": "Two Reform UK officials resign amid donation breach reports",
-   "category": "politics",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T14:47:24Z",
-   "last_seen": "2026-12-31T14:47:24Z",
-   "sources": [
-    "DW.com"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Two Reform UK officials resign amid donation breach reports",
-     "source": "DW.com",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0d4VVdNVXNheHp0MTdpa2d0bzRBMGlfU2NWNkFFOUtnZ1dvbnRFYkR0c2drdmxkRURxZkhYZTdhR0t5ZmhMYTEyQ3MyMVJtTHBvdjVkVjl3UXZsRnZ2SnJiRXZTRmRaSFcyWWZ1RzlrQlFTcWRyT0wxaVdfYWJ2eU90dlFiTzhXWHE3TnoyTjVCRkhKZlFF0gGXAUFVX3lxTE11S0RBQlhNbDVNSy1ZZnpyRHNiZWgxWUprcGtRTC1UcXZvQmE3R2RRSEI1VFhBeXp6TlVYaDBobjNjWWFTLXZaQjFWWDNUM0dLbnFtYTRSNTltZS1nd2YwdlE3Rkc1M2FEdmFmX3VOaWMxUUg0c2oySnV4UVF1OHNadFJPckpjOWVKWTZ2VXdNWjFZNndJcDQ?oc=5",
-     "published": "2026-12-31T14:47:24Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "991ee0d499",
-   "region": "GB",
-   "headline": "Ftse 100 storms ahead of major global rivals as British stocks surge 10.3 per cent in 2026",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T14:12:12Z",
-   "last_seen": "2026-12-31T14:12:12Z",
-   "sources": [
-    "GB News"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [
-     {
-      "key": "market",
-      "label": "Money / markets"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Add 'not financial advice'. Don't tell viewers to buy or sell."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Ftse 100 storms ahead of major global rivals as British stocks surge 10.3 per cent in 2026",
-     "source": "GB News",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnejBic2NaU1ZsblJMVi1XeEVJOHNScWxDSW5BckFUYUt5M3EzRFotdmhYdzYtZzFWNTB2OXdiMVpLczI0R1pzVjJvT3RLOWNkdVRfWEstMzdzTmdRSkhVeE8xMGg2YThZaVhlSmZkN09WUQ?oc=5",
-     "published": "2026-12-31T14:12:12Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "65e023063c",
-   "region": "GB",
-   "headline": "Teenager arrested over Facebook posts sues police",
-   "category": "court",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T14:00:00Z",
-   "last_seen": "2026-12-31T14:00:00Z",
-   "sources": [
-    "The Telegraph"
-   ],
-   "safety": {
-    "level": "high",
-    "verified": false,
-    "flags": [
-     {
-      "key": "minor",
-      "label": "Involves a minor"
-     },
-     {
-      "key": "police_case",
-      "label": "Police case / probe"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "Don't show or identify children involved in crime or abuse stories (Juvenile Justice Act).",
-     "Say \"case darj hua hai\" / \"police is probing\". A case or arrest is not guilt."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Teenager arrested over Facebook posts sues police",
-     "source": "The Telegraph",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGNobFlscVowTmI1UnlmZmd0cDhNSk9UTk1fOUx2LXliby1kWXUwaWpLQkhJSmc5blZyelhRZmdkeFpCYnlMdUlWRUVnbjhSQkc5cFpHTEsxNjZzNVMzV1FOaXpINEVISHdKNGFUcS1KY3ZpQ3gxU1BwQ1h2ak43SEh0RXF3SGRRakY2c0hmWThhVDNLeXEtNEtR?oc=5",
-     "published": "2026-12-31T14:00:00Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "e19e8d89ca",
-   "region": "GB",
-   "headline": "Morgan Rogers: Premier League star's goal applauded by opposition fans in appreciation for stunning strike",
-   "category": "politics",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T13:59:35Z",
-   "last_seen": "2026-12-31T13:59:35Z",
-   "sources": [
-    "GB News"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Morgan Rogers: Premier League star's goal applauded by opposition fans in appreciation for stunning strike",
-     "source": "GB News",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQk1lOFZpeFBMalN5c2doTDBJalc0QmUtbXN2YjZGSHF1Q0F6RVdfeF9pdTZMRUcxcUlDUmlwWndXZTdSUDRBTkpITVNTM3JzQnF2dUhuSjU1TnM5VDYzTWdQUUFLRlpkTDdrNGVMTXVhdWI2TnJ2ODFzVW9tNHZlNjNOX0lrOW4wQU0xUjB0WWdZYWxGMHlJ?oc=5",
-     "published": "2026-12-31T13:59:35Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "8606856c3c",
-   "region": "GB",
-   "headline": "Bank of Canada RPAA Fees Start Jan 1, 2027 at CAD 5,000",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T13:45:37Z",
-   "last_seen": "2026-12-31T13:45:37Z",
-   "sources": [
-    "JournalArta"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Bank of Canada RPAA Fees Start Jan 1, 2027 at CAD 5,000",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVG05RjNnOWRaS2FJUU9YMEhnUzh2cmtPYmpXcWsyRVRPX0htUnR3bmFmbFVXVU1BTXJmWXpqVm9UNEhWa01HM3pUVm9tRDVqSUh6X0RocDNjTFZuUVVzcUtpU0Zaem9LbjJCZEFtYnVDcG44RE85bERGLURGbFhtTmJ4M0t0b2xRSGQ3cXRHZURYeFo1RlhkelFGQ2RXUQ?oc=5",
-     "published": "2026-12-31T13:45:37Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "f43f84368e",
-   "region": "GB",
-   "headline": "Seven in 10 say more of their money is being swallowed up by household energy bills than a year ago",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T13:39:39Z",
-   "last_seen": "2026-12-31T13:39:39Z",
-   "sources": [
-    "Morning Star | The People’s Daily | Morning Star"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Seven in 10 say more of their money is being swallowed up by household energy bills than a year ago",
-     "source": "Morning Star | The People’s Daily | Morning Star",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOE93OFJpZkZBR1MzVzBBWURteUN4UkJlcmpKQ19RRElNbzByUVdmclR0S3dVQXhBVXV2SHRvY3RwVHVTel9MYi1nYTVBR0IxajhTWjcyNEQtN3dJdzBzeEs1SUJmaVFCZEdZYi1kRFFVbElYZkQwZ05LVU11OUhMQ0FNdVdyWHhVWUZ3SG41S3djMlNmbFpTazVRM2JMQVo1Wml4WjVIY1ppM0lvMU05T0x0NmRPdHBkMGhrRlZocnFnVWpTSktLNA?oc=5",
-     "published": "2026-12-31T13:39:39Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "e1208358fc",
-   "region": "GB",
-   "headline": "Britons should brace for SEVERAL MONTHS of high energy bills, analysts warn",
-   "category": "paisa",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T13:31:22Z",
-   "last_seen": "2026-12-31T13:31:22Z",
-   "sources": [
-    "GB News"
-   ],
-   "safety": {
-    "level": "ok",
-    "verified": false,
-    "flags": [],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\"."
-    ],
-    "sources": 1,
-    "established": 0,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Britons should brace for SEVERAL MONTHS of high energy bills, analysts warn",
-     "source": "GB News",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHRkNlFMMWJtZ2Z0WFZMYnJoNWFnbmM1V1RlZGs4dUZnZllrRktIenBDaDBVbGVDbmszN2lZQVlRY0twWWRKeXVlR3htVnZ1aTdpRElRSXIybmFkYVpsWVl0YTRJN0FwdGJsTjNYSjZLMzZJdXZyMDBfdUROYTM4VzJ3LU02V1V1?oc=5",
-     "published": "2026-12-31T13:31:22Z"
-    }
-   ],
-   "ai": null
-  },
-  {
-   "id": "7e845bc09b",
-   "region": "GB",
-   "headline": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
-   "category": "court",
-   "score": 3,
-   "label": "normal",
-   "first_seen": "2026-12-31T13:30:00Z",
-   "last_seen": "2026-12-31T13:30:00Z",
-   "sources": [
-    "The Guardian"
-   ],
-   "safety": {
-    "level": "careful",
-    "verified": false,
-    "flags": [
-     {
-      "key": "court",
-      "label": "Matter in court"
-     }
-    ],
-    "tips": [
-     "Only one outlet reports this so far. Wait for a second source or clearly say \"according to <outlet>\".",
-     "While a case is pending, don't predict the verdict or call anyone guilty. Quote the court/order exactly."
-    ],
-    "sources": 1,
-    "established": 1,
-    "convicted": false
-   },
-   "items": [
-    {
-     "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
-     "source": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFV5X1JMVnIxWUxudjlBM0dhY25KVXdRT3JmTUhIcEUydEgzM2Vsd3FOZm9INDdWd3RaczliWHV2aWZNcGp3RmNpSFF5Q2YzV3VkUnpCV2hXTDVzY2RaNDNfdXdGWmF0MWlpVUgzcTF5TnFsNzE4aWRBNEY5TUh5dGpJMjFUV0U3el83cThBR0kxdWl3a3B2SHFMcVlrdFc1bW02MHZldjUyaFVSVkxBWEwwWlp3RFVBakVoWXRmNnRBOGNzRUpJ?oc=5",
-     "published": "2026-12-31T13:30:00Z"
     }
    ],
    "ai": null
